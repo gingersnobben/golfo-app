@@ -55,3 +55,9 @@ US-washington north-america/us/washington
 US-west-virginia north-america/us/west-virginia
 US-wisconsin north-america/us/wisconsin
 US-wyoming north-america/us/wyoming
+Denmark europe/denmark
+Norway europe/norway
+Germany europe/germany
+Portugal europe/portugal
+Ireland europe/ireland-and-northern-ireland
+Canada north-america/canada
