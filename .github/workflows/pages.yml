@@ -156,8 +156,10 @@ jobs:
           set -euo pipefail
           pip install shapely
           mkdir -p new
-          shopt -s nullglob
-          for f in artifacts/*/region.tar.gz; do tar -xzf "$f" -C new; done
+          # Med flera regioner ligger de i var sin mapp, men en ensam region packas upp direkt i artifacts/.
+          find artifacts -name region.tar.gz -print -exec tar -xzf {} -C new \;
+          # Hellre ett rött bygge än ett grönt där det nybyggda saknas.
+          if [ -z "$(ls -A new)" ]; then echo "::error::No built regions found"; exit 1; fi
           python3 tools/merge_course_data.py --new new --old old --regions tools/regions.txt --out data
           du -sh data
 
