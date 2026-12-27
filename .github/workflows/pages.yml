@@ -114,7 +114,7 @@ jobs:
         run: |
           set -euo pipefail
           osmium tags-filter region.osm.pbf \
-            nwr/leisure=golf_course w/golf nwr/natural=water \
+            nwr/leisure=golf_course wr/golf nwr/natural=water \
             -o filtered.osm.pbf --overwrite
           rm -f region.osm.pbf
           osmium export filtered.osm.pbf -f geojsonseq -a type,id \
