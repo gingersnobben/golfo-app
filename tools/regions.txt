@@ -61,3 +61,4 @@ Germany europe/germany
 Portugal europe/portugal
 Ireland europe/ireland-and-northern-ireland
 Canada north-america/canada
+Australia australia-oceania/australia
