@@ -1,9 +1,12 @@
 # Publicerar golfo-app på GitHub Pages: supportsidan och Golfos banfiler (under /data).
 #
 # - Push till main: sidan publiceras om med de senast byggda banfilerna.
-# - Varje måndag natt (och manuellt via "Run workflow"): banfilerna byggs om från
+# - Den 3:e varje månad (och manuellt via "Run workflow"): banfilerna byggs om från
 #   OpenStreetMap (Geofabrik-exporter, regionerna i tools/regions.txt) och sparas i
 #   grenen course-data, som skrivs över varje gång så att repot inte växer.
+# - Varje region byggs för sig. Geofabrik kan vara långsam (ca 0,5 MB/s), så en enda lång kö
+#   hinner inte klart. En region som misslyckas behåller banorna från förra bygget.
+# - Bara vissa länder: skriv dem i "regions", t.ex. "Denmark, Norway".
 #
 # Inställning som krävs en gång: Settings → Pages → Build and deployment → Source: GitHub Actions.
 # Banfilerna: © OpenStreetMap contributors, Open Database License (ODbL).
@@ -14,13 +17,17 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 2 * * 1"
+    - cron: "17 2 3 * *"
   workflow_dispatch:
     inputs:
       rebuild:
         description: "Build course data from OpenStreetMap"
         type: boolean
         default: true
+      regions:
+        description: "Only these regions, e.g. Denmark, Norway (empty = all)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -32,12 +39,41 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  course-data:
+  plan:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.rebuild)
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    outputs:
+      regions: ${{ steps.list.outputs.regions }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - id: list
+        env:
+          ONLY: ${{ inputs.regions }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, sys
+          rows = [l.split() for l in open("tools/regions.txt", encoding="utf-8")
+                  if l.strip() and not l.startswith("#")]
+          only = {n.strip().lower() for n in os.environ["ONLY"].split(",") if n.strip()}
+          unknown = only - {r[0].lower() for r in rows}
+          if unknown:
+              sys.exit("Not in tools/regions.txt: " + ", ".join(sorted(unknown)))
+          picked = [{"name": r[0], "path": r[1]} for r in rows if not only or r[0].lower() in only]
+          print("regions=" + json.dumps(picked))
+          PY
+
+  region:
+    needs: plan
+    name: ${{ matrix.region.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        region: ${{ fromJSON(needs.plan.outputs.regions) }}
+    steps:
+      - uses: actions/checkout@v5
 
       - uses: actions/setup-python@v5
         with:
@@ -49,35 +85,81 @@ jobs:
           sudo apt-get install -y osmium-tool
           pip install shapely
 
+      - name: Download
+        env:
+          REGION: ${{ matrix.region.path }}
+        run: |
+          # "latest" pekar på en daterad fil. Den hämtas direkt, så att en avbruten
+          # nedladdning kan fortsätta på samma fil även efter midnatt.
+          for try in 1 2 3 4 5 6 7 8; do
+            if [ -z "${url:-}" ]; then
+              url=$(curl -sSfIL --connect-timeout 30 -o /dev/null -w '%{url_effective}' \
+                "https://download.geofabrik.de/$REGION-latest.osm.pbf") || url=""
+            fi
+            # Står den still i två minuter avbryts den och fortsätter där den slutade.
+            if [ -n "$url" ] && curl -sSfL -C - --connect-timeout 30 --speed-limit 20000 --speed-time 120 \
+                "$url" -o region.osm.pbf; then
+              ls -lh region.osm.pbf
+              exit 0
+            fi
+            echo "Try $try stopped, continuing"
+            sleep $((try * 20))
+          done
+          echo "::error::Download of $REGION failed"
+          exit 1
+
       - name: Build course files
+        env:
+          NAME: ${{ matrix.region.name }}
         run: |
           set -euo pipefail
-          mkdir -p work data
-          : > work/manifest.jsonl
-          # Varje steg avbryter regionen vid fel (set -e gäller inte inne i "if !").
-          build_region() {
-            curl -sSfL --retry 3 "https://download.geofabrik.de/$1-latest.osm.pbf" -o work/region.osm.pbf || return 1
-            osmium tags-filter work/region.osm.pbf \
-              nwr/leisure=golf_course w/golf nwr/natural=water \
-              -o work/filtered.osm.pbf --overwrite || return 1
-            rm -f work/region.osm.pbf
-            osmium export work/filtered.osm.pbf -f geojsonseq -a type,id \
-              --geometry-types=linestring,polygon -o work/region.geojsonseq --overwrite || return 1
-            rm -f work/filtered.osm.pbf
-            python3 tools/build_course_data.py region \
-              --input work/region.geojsonseq --out data --manifest work/manifest.jsonl || return 1
-            rm -f work/region.geojsonseq
-          }
-          grep -v '^#' tools/regions.txt | grep -v '^\s*$' | while read -r name path; do
-            echo "== $name"
-            # En region som misslyckas (t.ex. tillfälligt nätverksfel) stoppar inte de andra.
-            if ! build_region "$path"; then
-              echo "::warning::Course data for $name failed"
-              rm -f work/region.osm.pbf work/filtered.osm.pbf work/region.geojsonseq
-            fi
-          done
-          regions=$(grep -v '^#' tools/regions.txt | grep -v '^\s*$' | awk '{print $1}' | paste -sd, -)
-          python3 tools/build_course_data.py tiles --out data --manifest work/manifest.jsonl --regions "$regions"
+          osmium tags-filter region.osm.pbf \
+            nwr/leisure=golf_course w/golf nwr/natural=water \
+            -o filtered.osm.pbf --overwrite
+          rm -f region.osm.pbf
+          osmium export filtered.osm.pbf -f geojsonseq -a type,id \
+            --geometry-types=linestring,polygon -o region.geojsonseq --overwrite
+          python3 tools/build_course_data.py region \
+            --input region.geojsonseq --out "new/$NAME" --manifest manifest.jsonl
+          mkdir -p "new/$NAME"
+          mv manifest.jsonl "new/$NAME/"
+          tar -czf region.tar.gz -C new "$NAME"
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: region-${{ matrix.region.name }}
+          path: region.tar.gz
+          retention-days: 3
+
+  course-data:
+    needs: [plan, region]
+    # Även om någon region misslyckades: den behåller sina gamla banor.
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Måste lyckas: utan förra bygget skulle regioner som inte byggdes nu försvinna.
+      - name: Get last build
+        uses: actions/checkout@v5
+        with:
+          ref: course-data
+          path: old
+
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: region-*
+          path: artifacts
+
+      - name: Merge
+        run: |
+          set -euo pipefail
+          pip install shapely
+          mkdir -p new
+          shopt -s nullglob
+          for f in artifacts/*/region.tar.gz; do tar -xzf "$f" -C new; done
+          python3 tools/merge_course_data.py --new new --old old --regions tools/regions.txt --out data
+          du -sh data
 
       - name: Save to branch course-data
         run: |
@@ -91,8 +173,11 @@ jobs:
           git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" course-data
 
   deploy:
-    needs: course-data
-    if: always() && (needs.course-data.result == 'success' || needs.course-data.result == 'skipped')
+    needs: [plan, course-data]
+    # Vid en vanlig push hoppas bygget över och sidan publiceras direkt.
+    if: >-
+      ${{ !cancelled() && (needs.course-data.result == 'success'
+      || (needs.plan.result == 'skipped' && needs.course-data.result == 'skipped')) }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -115,7 +200,7 @@ jobs:
             --exclude '_site' --exclude '_course-data' ./ _site/
           if [ -d _course-data ]; then
             mkdir -p _site/data
-            rsync -a --exclude '.git' _course-data/ _site/data/
+            rsync -a --exclude '.git' --exclude 'manifests' _course-data/ _site/data/
           fi
 
       - uses: actions/configure-pages@v5
