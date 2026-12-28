@@ -1,0 +1,589 @@
+{"id": "w4618086", "name": "Golf Club an der Göhrde e.V.", "center": [53.078355, 10.892198], "bbox": [53.074894, 10.884479, 53.082038, 10.900893], "holes": 18}
+{"id": "w4704102", "name": "Golfanlage Hummelbachaue", "center": [51.16344, 6.717235], "bbox": [51.155891, 6.709277, 51.170616, 6.723548], "holes": 27}
+{"id": "w4756114", "name": "Golfclub Prenden", "center": [52.78497, 13.567604], "bbox": [52.778523, 13.556608, 52.791148, 13.579567], "holes": 27}
+{"id": "w5117894", "name": "Frankfurter Golf Club e.V.", "center": [50.072138, 8.625965], "bbox": [50.06958, 8.618094, 50.074905, 8.635277], "holes": 18}
+{"id": "w5120606", "name": "Golfclub Schönbuch", "center": [48.613429, 9.021993], "bbox": [48.606797, 9.013364, 48.620081, 9.027498], "holes": 25}
+{"id": "w5848491", "name": "Golfplatz Kallin", "center": [52.695751, 12.97221], "bbox": [52.692068, 12.964988, 52.700272, 12.979618], "holes": 27}
+{"id": "w7893269", "name": "Golf Nippenburg", "center": [48.862458, 9.070756], "bbox": [48.857817, 9.05976, 48.867154, 9.080023], "holes": 22}
+{"id": "w8015072", "name": "Golfclub Mahlow e.V.", "center": [52.355309, 13.435156], "bbox": [52.353516, 13.43268, 52.357322, 13.439298], "holes": 9}
+{"id": "w8032415", "name": "Golfpark am Löwenhof", "center": [50.324174, 8.707117], "bbox": [50.3186, 8.698231, 50.329836, 8.713935], "holes": 18}
+{"id": "w8055900", "name": "Golfclub Bad Nauheim", "center": [50.375031, 8.735145], "bbox": [50.37237, 8.726346, 50.378164, 8.738797], "holes": 9}
+{"id": "w8880923", "name": "Golfclub Lindenhof e.V.", "center": [50.205965, 8.767407], "bbox": [50.20071, 8.760305, 50.211181, 8.772983], "holes": 18}
+{"id": "w9057377", "name": "Golfplatz", "center": [50.189069, 8.514041], "bbox": [50.185762, 8.50318, 50.192501, 8.51903], "holes": 18}
+{"id": "w9550476", "name": "Golfclub Essen-Heidhausen e.V.", "center": [51.36656, 7.03313], "bbox": [51.362412, 7.021158, 51.370768, 7.040399], "holes": 27}
+{"id": "w9703066", "name": "Golfclub Wildenrath e.V.", "center": [51.117642, 6.236891], "bbox": [51.112536, 6.228301, 51.122794, 6.241407], "holes": 18}
+{"id": "w10514004", "name": "Kiawah Golfpark Riedstadt", "center": [49.86226, 8.46704], "bbox": [49.856422, 8.459535, 49.867221, 8.474469], "holes": 40}
+{"id": "w11656339", "name": "Burgdorfer Golfclub", "center": [52.525724, 10.009208], "bbox": [52.520723, 10.002148, 52.531193, 10.015102], "holes": 18}
+{"id": "w13671106", "name": "Golfpark Bachgrund", "center": [49.940704, 8.555892], "bbox": [49.934641, 8.542411, 49.946753, 8.563542], "holes": 62}
+{"id": "w14002229", "name": "Golfclub Herzogswalde", "center": [51.005493, 13.490297], "bbox": [51.000566, 13.4819, 51.010525, 13.501754], "holes": 27}
+{"id": "w15561076", "name": "Golfclub München Eichenried", "center": [48.270936, 11.771152], "bbox": [48.265208, 11.757419, 48.276237, 11.780698], "holes": 27}
+{"id": "r2703054", "name": "Golfplatz Universität", "center": [51.70228, 8.77548], "bbox": [51.700495, 8.768308, 51.703414, 8.778505], "holes": 9}
+{"id": "w17095544", "name": "Golf-Club St. Leon-Rot", "center": [49.248981, 8.61791], "bbox": [49.240165, 8.609869, 49.257765, 8.635341], "holes": 18}
+{"id": "w17727450", "name": "Golfclub Olching e.V.", "center": [48.218903, 11.347167], "bbox": [48.213891, 11.338295, 48.224035, 11.35463], "holes": 18}
+{"id": "w19204706", "name": "Golf-Club Buxtehude", "center": [53.422884, 9.707666], "bbox": [53.420069, 9.697085, 53.426114, 9.718859], "holes": 18}
+{"id": "w19935191", "name": "Niederrheinischer Golfclub Duisburg e.V.", "center": [51.375114, 6.787767], "bbox": [51.370109, 6.782233, 51.379895, 6.790866], "holes": 9}
+{"id": "w22918381", "name": "POTTGOLF Gelsenkirchen", "center": [51.535109, 7.036058], "bbox": [51.532686, 7.028398, 51.537442, 7.042142], "holes": 9}
+{"id": "w22933542", "name": "Golf-Club am Reichswald", "center": [49.504027, 11.081785], "bbox": [49.500607, 11.071361, 49.5084, 11.090928], "holes": 18}
+{"id": "w23023896", "name": "Golfclub Schloss Westerholt e.V.", "center": [51.593453, 7.08213], "bbox": [51.589182, 7.077212, 51.598035, 7.09926], "holes": 17}
+{"id": "w23040983", "name": "Düsseldorfer Golf Club", "center": [51.289264, 6.885524], "bbox": [51.284695, 6.879174, 51.293903, 6.895061], "holes": 18}
+{"id": "w23196447", "name": "Golfclub Schönbuch", "center": [48.608878, 9.02487], "bbox": [48.607366, 9.022575, 48.610291, 9.026564], "holes": 2}
+{"id": "r2674922", "name": "Green Eagle", "center": [53.318843, 10.224343], "bbox": [53.312565, 10.213123, 53.331944, 10.244082], "holes": 35}
+{"id": "w23423168", "name": "Golfclub Dresden Elbflorenz e.V.", "center": [50.9751, 13.702017], "bbox": [50.969519, 13.695717, 50.980686, 13.708488], "holes": 18}
+{"id": "w23480576", "name": "Golfclub am Kloster Kamp", "center": [51.511294, 6.520891], "bbox": [51.504599, 6.51685, 51.518068, 6.525771], "holes": 18}
+{"id": "w23777242", "name": "Golfclub Schwarze Heide Bottrop-Kirchhellen e.V.", "center": [51.633669, 6.916144], "bbox": [51.628425, 6.909938, 51.63853, 6.927419], "holes": 24}
+{"id": "w24004611", "name": "POTTGOLF Oberhausen", "center": [51.523508, 6.88854], "bbox": [51.519157, 6.883692, 51.527867, 6.894341], "holes": 18}
+{"id": "w24061506", "name": "1. Golfclub Fürth", "center": [49.503297, 10.959519], "bbox": [49.497264, 10.953314, 49.509198, 10.966613], "holes": 27}
+{"id": "w24296278", "name": "Golf-Club Jersbek", "center": [53.743668, 10.234225], "bbox": [53.73949, 10.226312, 53.747855, 10.241642], "holes": 18}
+{"id": "r19775804", "name": "ETUF Golfplatz", "center": [51.399782, 6.999643], "bbox": [51.394464, 6.996869, 51.402253, 7.003167], "holes": 9}
+{"id": "w24490407", "name": "Golfclub Bergisch Land", "center": [51.298293, 7.116571], "bbox": [51.292822, 7.109379, 51.303244, 7.12549], "holes": 1}
+{"id": "w24521331", "name": "GolfRange Nürnberg", "center": [49.379897, 10.978365], "bbox": [49.37526, 10.973364, 49.383479, 10.983218], "holes": 10}
+{"id": "r3347269", "name": "Golfanlage Rottbach", "center": [48.25176, 11.26163], "bbox": [48.241124, 11.249713, 48.257272, 11.272049], "holes": 30}
+{"id": "w24565761", "name": "Öffentliche Golfsportanlage Roggendorf", "center": [51.05241, 6.839151], "bbox": [51.046965, 6.834615, 51.057926, 6.84897], "holes": 18}
+{"id": "w24630108", "name": "golfyouup 9-Loch-Anlage", "center": [48.953183, 8.731379], "bbox": [48.950991, 8.725623, 48.955315, 8.736659], "holes": 33}
+{"id": "w24667322", "name": "Golf-Club Hoisdorf e.V.", "center": [53.633985, 10.339653], "bbox": [53.628677, 10.328428, 53.639272, 10.35074], "holes": 18}
+{"id": "w24668719", "name": "Märkischer Golfclub Hagen e.V.", "center": [51.390476, 7.554766], "bbox": [51.387789, 7.54701, 51.393044, 7.559266], "holes": 9}
+{"id": "w24683850", "name": "Golf Club Grasbrunn", "center": [48.055561, 11.764947], "bbox": [48.050923, 11.757752, 48.059877, 11.770307], "holes": 9}
+{"id": "w24684203", "name": "Golfclub Schloß Egmating e.V.", "center": [47.999976, 11.804447], "bbox": [47.995447, 11.796539, 48.004667, 11.811772], "holes": 18}
+{"id": "w24708211", "name": "Golfclub Gut Haseldorf e.V.", "center": [53.663203, 9.630562], "bbox": [53.659595, 9.623816, 53.667587, 9.639457], "holes": 18}
+{"id": "r3346509", "name": "Münchner Golfplatz Eschenried", "center": [48.214371, 11.414983], "bbox": [48.209038, 11.399536, 48.226013, 11.428141], "holes": 36}
+{"id": "w24726921", "name": "Golfclub Chieming", "center": [47.935329, 12.551103], "bbox": [47.928719, 12.544831, 47.941836, 12.564114], "holes": 18}
+{"id": "w24815090", "name": "Golf Gleidingen", "center": [52.27194, 9.863768], "bbox": [52.266402, 9.850655, 52.277523, 9.874157], "holes": 27}
+{"id": "w24849982", "name": "Golfplatz Auf der Lausward", "center": [51.224137, 6.735301], "bbox": [51.222117, 6.729296, 51.226147, 6.744486], "holes": 9}
+{"id": "w24871476", "name": "Golf-Klub Braunschweig e.V.", "center": [52.240958, 10.552939], "bbox": [52.237071, 10.54472, 52.244794, 10.559921], "holes": 18}
+{"id": "w24891563", "name": "Golfclub Ravensburg", "center": [47.797863, 9.554364], "bbox": [47.794266, 9.54615, 47.801234, 9.563638], "holes": 24}
+{"id": "w24891813", "name": "Gross Flottbeker Tennis-, Hockey- und Golf-Club e.V.", "center": [53.556419, 9.87479], "bbox": [53.554789, 9.87122, 53.558174, 9.878319], "holes": 18}
+{"id": "w24928791", "name": "Golf Park Weidenhof", "center": [53.662688, 9.764339], "bbox": [53.658795, 9.755795, 53.666856, 9.773137], "holes": 1}
+{"id": "w24928931", "name": "Golf-Park Peiner Hof", "center": [53.666971, 9.772662], "bbox": [53.662636, 9.757785, 53.671754, 9.777005], "holes": 18}
+{"id": "w25194202", "name": "Golfclub an der Schlei", "center": [54.489779, 9.663297], "bbox": [54.484642, 9.657341, 54.494846, 9.676652], "holes": 18}
+{"id": "w25201108", "name": "Hamburger Golfclub e. V. Falkenstein", "center": [53.573437, 9.76785], "bbox": [53.57045, 9.758918, 53.576655, 9.776759], "holes": 18}
+{"id": "r2674906", "name": "Golf Lounge Resort Moorfleet", "center": [53.506572, 10.073357], "bbox": [53.501117, 10.070068, 53.50817, 10.079217], "holes": 15}
+{"id": "w25420641", "name": "Golfclub Schloss Miel", "center": [50.664295, 6.913748], "bbox": [50.659572, 6.905278, 50.669192, 6.922664], "holes": 18}
+{"id": "w25678116", "name": "Golfplatz Am Alten Fliess", "center": [50.98269, 6.741534], "bbox": [50.975681, 6.733994, 50.989234, 6.750193], "holes": 27}
+{"id": "w25816640", "name": "Lippischer Golfclub", "center": [51.963336, 8.990032], "bbox": [51.959535, 8.981053, 51.967206, 8.995469], "holes": 18}
+{"id": "r3349728", "name": "Golfclub Lechfeld e.V.", "center": [48.291752, 10.879455], "bbox": [48.290607, 10.868706, 48.293228, 10.883188], "holes": 9}
+{"id": "w25895613", "name": "Golfclub Wolfsburg", "center": [52.487945, 10.700404], "bbox": [52.484785, 10.690035, 52.491821, 10.710717], "holes": 20}
+{"id": "w25930789", "name": "Golf Gut Ottenhausen", "center": [51.970498, 8.813038], "bbox": [51.965737, 8.803976, 51.975338, 8.821282], "holes": 18}
+{"id": "w26178122", "name": "Golfclub Nordkirchen", "center": [51.75636, 7.519004], "bbox": [51.752519, 7.510191, 51.76004, 7.523734], "holes": 18}
+{"id": "w26207496", "name": "Golf & Country Club Hohwachter Bucht", "center": [54.305579, 10.636674], "bbox": [54.297024, 10.621016, 54.314155, 10.64723], "holes": 27}
+{"id": "w26244662", "name": "Golfanlage Gut Heckenhof", "center": [50.762785, 7.424452], "bbox": [50.756764, 7.419122, 50.768524, 7.437356], "holes": 21}
+{"id": "w26244663", "name": "Golfanlage Gut Heckenhof", "center": [50.759034, 7.43687], "bbox": [50.755498, 7.43237, 50.762681, 7.441772], "holes": 6}
+{"id": "w26308178", "name": "GolfRange Hamburg-Oststeinbek", "center": [53.55306, 10.168768], "bbox": [53.549401, 10.164922, 53.556656, 10.172434], "holes": 9}
+{"id": "r3349709", "name": "Golfclub Donauwörth Gut Lederstatt", "center": [48.736616, 10.802186], "bbox": [48.732584, 10.793436, 48.746491, 10.810827], "holes": 18}
+{"id": "w26425813", "name": "Mainzer Golfclub", "center": [50.021817, 8.18748], "bbox": [50.016209, 8.180243, 50.02732, 8.19628], "holes": 18}
+{"id": "w26585689", "name": "Golf Club Trier e.V.", "center": [49.84339, 6.819402], "bbox": [49.837791, 6.809846, 49.849123, 6.826063], "holes": 18}
+{"id": "r13434766", "name": "Golfclub Gifhorn", "center": [52.503034, 10.491595], "bbox": [52.499547, 10.484258, 52.509588, 10.502978], "holes": 18}
+{"id": "w26637017", "name": "Golfplatz Dreibäumen", "center": [51.137738, 7.279538], "bbox": [51.133578, 7.271154, 51.141534, 7.290064], "holes": 18}
+{"id": "w26726281", "name": "Golfclub Teplice", "center": [50.7284, 13.755711], "bbox": [50.726064, 13.748217, 50.730641, 13.761241], "holes": 9}
+{"id": "w26763348", "name": "Golfclub Lippstadt", "center": [51.695523, 8.328548], "bbox": [51.689604, 8.315137, 51.701673, 8.340604], "holes": 27}
+{"id": "w26766438", "name": null, "center": [49.554695, 10.882614], "bbox": [49.548344, 10.878766, 49.560784, 10.895688], "holes": 18}
+{"id": "w26774362", "name": "Berliner Golf Club Gatow e.V.", "center": [52.46521, 13.147622], "bbox": [52.461268, 13.138504, 52.469227, 13.156336], "holes": 18}
+{"id": "w26981048", "name": "West Golf", "center": [50.813858, 7.102185], "bbox": [50.811837, 7.095373, 50.816123, 7.108867], "holes": 9}
+{"id": "w27058396", "name": "Potsdamer Golfclub e.V.", "center": [52.506054, 12.81531], "bbox": [52.501244, 12.808181, 52.509897, 12.831023], "holes": 18}
+{"id": "w27135407", "name": "Golfpark Idstein", "center": [50.262977, 8.260678], "bbox": [50.254798, 8.25168, 50.270816, 8.270623], "holes": 36}
+{"id": "w27219743", "name": "Golf- und Landclub Coesfeld", "center": [51.911596, 7.116873], "bbox": [51.907647, 7.10296, 51.91555, 7.125084], "holes": 18}
+{"id": "r16406292", "name": "Gut Waldhof", "center": [53.811933, 10.090859], "bbox": [53.808937, 10.080307, 53.817839, 10.102087], "holes": 27}
+{"id": "r14039852", "name": "Golf-Club Oberneuland", "center": [53.083871, 8.921129], "bbox": [53.079884, 8.914053, 53.087062, 8.930826], "holes": 18}
+{"id": "w27602541", "name": "Golf Resort Berlin Pankow", "center": [52.587001, 13.470936], "bbox": [52.583483, 13.457756, 52.590711, 13.483513], "holes": 36}
+{"id": "w27692817", "name": "GolfRange Berlin-Großbeeren", "center": [52.346986, 13.266157], "bbox": [52.34458, 13.260695, 52.349613, 13.271534], "holes": 9}
+{"id": "w28013935", "name": "Golfclub Ingolstadt", "center": [48.763856, 11.371595], "bbox": [48.759717, 11.35934, 48.767921, 11.377892], "holes": 8}
+{"id": "w28016419", "name": "Gut Kaden", "center": [53.786112, 9.952875], "bbox": [53.779144, 9.940995, 53.79296, 9.968357], "holes": 27}
+{"id": "w28050565", "name": "Gut Apeldör", "center": [54.274284, 9.194931], "bbox": [54.268393, 9.18268, 54.280362, 9.204556], "holes": 25}
+{"id": "w28050566", "name": "Golfclub Lohersand e. V.", "center": [54.352063, 9.539098], "bbox": [54.348775, 9.532963, 54.355855, 9.554648], "holes": 18}
+{"id": "w28196779", "name": "Golfresort Strandgrün Timmendorfer Strand", "center": [54.002672, 10.749846], "bbox": [53.993835, 10.740887, 54.010533, 10.756547], "holes": 18}
+{"id": "w28265516", "name": null, "center": [52.418331, 9.539042], "bbox": [52.415698, 9.532053, 52.420786, 9.547803], "holes": 12}
+{"id": "w28323732", "name": null, "center": [52.422925, 9.534746], "bbox": [52.42024, 9.530391, 52.425302, 9.541993], "holes": 6}
+{"id": "w28350361", "name": "Golfclub Bamberg", "center": [49.987984, 10.969752], "bbox": [49.985085, 10.961955, 49.990899, 10.981974], "holes": 18}
+{"id": "w28417623", "name": "GolfPark Leipzig", "center": [51.410108, 12.408767], "bbox": [51.403788, 12.400938, 51.417749, 12.415889], "holes": 24}
+{"id": "r3346492", "name": "Golfclub Schloss Guttenburg", "center": [48.200106, 12.469399], "bbox": [48.184226, 12.464398, 48.203764, 12.477296], "holes": 18}
+{"id": "w28935815", "name": "Golf-Club Darmstadt Traisa", "center": [49.842526, 8.718657], "bbox": [49.839551, 8.715535, 49.845467, 8.726293], "holes": 16}
+{"id": "w29052708", "name": "Golfclub Hamburg-Ahrensburg", "center": [53.676285, 10.202663], "bbox": [53.670455, 10.197958, 53.68222, 10.206481], "holes": 37}
+{"id": "w29076011", "name": "Golfclub am Habsberg e.V.", "center": [49.302633, 11.611999], "bbox": [49.295905, 11.601688, 49.309469, 11.619208], "holes": 18}
+{"id": "w29135517", "name": "Robert-Baker-Platz", "center": [52.33411, 13.47213], "bbox": [52.330235, 13.460247, 52.337932, 13.485671], "holes": 18}
+{"id": "w29279229", "name": "Golf Club Lutzhorn e.V.", "center": [53.853402, 9.788203], "bbox": [53.848375, 9.777786, 53.857509, 9.794943], "holes": 18}
+{"id": "w29293558", "name": "Golfclub Gut Waldshagen", "center": [54.125162, 10.454567], "bbox": [54.121643, 10.446107, 54.128637, 10.463895], "holes": 18}
+{"id": "w29293999", "name": "Golf & Country Club", "center": [48.14546, 8.41213], "bbox": [48.142298, 8.404866, 48.148569, 8.426939], "holes": 3}
+{"id": "w29331813", "name": "Wittelsbacher Golfclub Rohrenfeld - Neuburg e.V.", "center": [48.725166, 11.263432], "bbox": [48.720694, 11.253584, 48.72952, 11.273532], "holes": 18}
+{"id": "w29419553", "name": "Golf- und Landclub Oberpfälzer Wald", "center": [49.359351, 12.265016], "bbox": [49.356201, 12.258627, 49.362459, 12.275896], "holes": 18}
+{"id": "w29498811", "name": "Golf Club Curau", "center": [53.952649, 10.634321], "bbox": [53.947406, 10.627474, 53.957477, 10.641762], "holes": 18}
+{"id": "w29592860", "name": "Hamburger Land und Golfclub Hittfeld", "center": [53.397138, 9.954258], "bbox": [53.39376, 9.945963, 53.401228, 9.963004], "holes": 18}
+{"id": "r16363754", "name": "Golf & Landclub Gut Uhlenhorst", "center": [54.427456, 10.14689], "bbox": [54.412857, 10.128393, 54.430512, 10.153162], "holes": 27}
+{"id": "w30100580", "name": "Golf-Club Bad Pyrmont", "center": [51.964203, 9.220264], "bbox": [51.959224, 9.206885, 51.969163, 9.22819], "holes": 18}
+{"id": "w30393446", "name": "Golfclub Leverkusen", "center": [51.006932, 7.005782], "bbox": [50.997285, 7.000752, 51.016413, 7.01209], "holes": 18}
+{"id": "w30427971", "name": "GolfRange Augsburg", "center": [48.326434, 10.861637], "bbox": [48.321719, 10.857461, 48.331189, 10.865704], "holes": 4}
+{"id": "w30674674", "name": null, "center": [52.06141, 9.255183], "bbox": [52.060948, 9.252226, 52.061915, 9.256432], "holes": 1}
+{"id": "w30674700", "name": null, "center": [52.064257, 9.239527], "bbox": [52.063762, 9.236605, 52.064866, 9.242206], "holes": 1}
+{"id": "w30674711", "name": null, "center": [52.06234, 9.241142], "bbox": [52.06127, 9.237418, 52.063482, 9.242086], "holes": 1}
+{"id": "w30674712", "name": null, "center": [52.061809, 9.245273], "bbox": [52.061442, 9.242997, 52.062201, 9.247465], "holes": 1}
+{"id": "w30674713", "name": null, "center": [52.063302, 9.245287], "bbox": [52.062689, 9.242957, 52.063896, 9.245832], "holes": 1}
+{"id": "w30674715", "name": null, "center": [52.06153, 9.248983], "bbox": [52.061207, 9.247148, 52.061921, 9.252355], "holes": 1}
+{"id": "w30711102", "name": "Bochumer Golf Club e.V.", "center": [51.428473, 7.254791], "bbox": [51.421983, 7.25117, 51.434964, 7.26588], "holes": 18}
+{"id": "r13495220", "name": "Golfanlage Düsseldorf Grafenberg", "center": [51.253853, 6.843898], "bbox": [51.248741, 6.839315, 51.257942, 6.857621], "holes": 14}
+{"id": "w31058116", "name": "Golfclub Kirchheim-Wendlingen", "center": [48.67016, 9.419851], "bbox": [48.664668, 9.410019, 48.675951, 9.428737], "holes": 18}
+{"id": "w31266332", "name": "Golfclub Ravensberger Land", "center": [52.107498, 8.552785], "bbox": [52.102688, 8.547657, 52.112413, 8.55801], "holes": 22}
+{"id": "w31720925", "name": "Golf- und Country Club Seddiner See", "center": [52.282067, 13.039524], "bbox": [52.27702, 13.02285, 52.289079, 13.049523], "holes": 36}
+{"id": "w31823502", "name": "Golf Club Schloss Braunfels", "center": [50.521209, 8.367212], "bbox": [50.51614, 8.360121, 50.526493, 8.374785], "holes": 18}
+{"id": "r2298442", "name": "Golfclub Schloss Breitenburg e. V.", "center": [53.90511, 9.55945], "bbox": [53.892317, 9.549857, 53.909731, 9.565277], "holes": 24}
+{"id": "w32271567", "name": "Lübeck-Travemünder Golfclub e.V.", "center": [53.98121, 10.872692], "bbox": [53.975399, 10.862714, 53.987161, 10.882208], "holes": 27}
+{"id": "w32571146", "name": "Golfplatz Sülfeld", "center": [53.787344, 10.232448], "bbox": [53.781887, 10.219807, 53.792834, 10.238525], "holes": 27}
+{"id": "w33405906", "name": "Kleiner Schlossplatz", "center": [48.482375, 9.053205], "bbox": [48.479886, 9.050972, 48.484843, 9.063629], "holes": 9}
+{"id": "w33694836", "name": "Golfplatz Lederbach - Quellness Golf Resort Bad Griesbach", "center": [48.467961, 13.170249], "bbox": [48.463595, 13.161664, 48.472441, 13.177625], "holes": 18}
+{"id": "w34304381", "name": "New Course", "center": [50.25367, 8.576081], "bbox": [50.251632, 8.570445, 50.255433, 8.580314], "holes": 3}
+{"id": "w34342316", "name": "Golf Club Paderborner Land", "center": [51.714161, 8.599917], "bbox": [51.709618, 8.590289, 51.718724, 8.612028], "holes": 33}
+{"id": "w34947956", "name": "Golfclub Erftaue", "center": [51.028361, 6.571832], "bbox": [51.021956, 6.565759, 51.034552, 6.58134], "holes": 18}
+{"id": "w35076269", "name": "Golfpark Krogaspe", "center": [54.116166, 9.925888], "bbox": [54.109569, 9.91603, 54.122751, 9.936914], "holes": 27}
+{"id": "w35140402", "name": "Senne Golfclub Gut Welschof", "center": [51.893241, 8.699038], "bbox": [51.886266, 8.688156, 51.900192, 8.705268], "holes": 18}
+{"id": "w35277364", "name": "Golfanlagen SSZ Köln-Wahn e.V.", "center": [50.865661, 7.086802], "bbox": [50.865044, 7.084917, 50.867077, 7.088667], "holes": 9}
+{"id": "w35786424", "name": "Golfclub Garmisch-Partenkirchen e.V.", "center": [47.550478, 11.148963], "bbox": [47.544505, 11.139686, 47.556392, 11.153045], "holes": 18}
+{"id": "w35897127", "name": "Golf Club Castrop-Rauxel e.V. in Frohlinde", "center": [51.534902, 7.344072], "bbox": [51.528878, 7.331219, 51.540955, 7.358611], "holes": 27}
+{"id": "w35946853", "name": "Golfclub Hauptsmoorwald Bamberg", "center": [49.916696, 10.931837], "bbox": [49.912362, 10.927858, 49.920671, 10.937196], "holes": 9}
+{"id": "w36487685", "name": "Golfclub Siek/Ahrensburg", "center": [53.635454, 10.274125], "bbox": [53.63082, 10.267346, 53.640204, 10.290008], "holes": 27}
+{"id": "w36911842", "name": "Golfplatz Warnemünde", "center": [54.165064, 12.019313], "bbox": [54.160016, 12.009998, 54.171374, 12.031364], "holes": 27}
+{"id": "r3346525", "name": "Thermengolf Bad Füssing - Kirchham", "center": [48.342995, 13.285875], "bbox": [48.333405, 13.274582, 48.347301, 13.292014], "holes": 18}
+{"id": "w37039669", "name": "Golfclub am Lüderich", "center": [50.941228, 7.217654], "bbox": [50.936978, 7.207625, 50.945515, 7.223781], "holes": 18}
+{"id": "w37062679", "name": "Golf am Heerhof", "center": [52.122479, 8.742294], "bbox": [52.120048, 8.73718, 52.124774, 8.748357], "holes": 9}
+{"id": "w37062875", "name": "Golfclub Herford", "center": [52.154716, 8.781065], "bbox": [52.151233, 8.776508, 52.158158, 8.785842], "holes": 18}
+{"id": "w37649290", "name": "Golfanlage Duvenhof Willich", "center": [51.255191, 6.611354], "bbox": [51.249788, 6.600844, 51.260869, 6.618221], "holes": 13}
+{"id": "w37705410", "name": "Golf Club Gut Ising e.V.", "center": [47.925243, 12.509618], "bbox": [47.921483, 12.506632, 47.929073, 12.516704], "holes": 9}
+{"id": "w38345391", "name": "Golfclub Tuniberg", "center": [47.967021, 7.674628], "bbox": [47.962514, 7.665943, 47.971533, 7.685558], "holes": 18}
+{"id": "w38428839", "name": "Golfanlage Dreifelden", "center": [50.598548, 7.83339], "bbox": [50.593225, 7.829183, 50.603906, 7.845111], "holes": 18}
+{"id": "w38449309", "name": "Rheinblick Golf Course", "center": [50.07749, 8.162573], "bbox": [50.073405, 8.15279, 50.081537, 8.172609], "holes": 18}
+{"id": "w38692460", "name": "Golfclub Schloss Meisdorf e.V.", "center": [51.708921, 11.279795], "bbox": [51.703972, 11.266001, 51.713862, 11.286235], "holes": 18}
+{"id": "r2712254", "name": "Golfclub Seligenstadt am Kortenbach e. V.", "center": [50.04553, 8.94688], "bbox": [50.040073, 8.937661, 50.050941, 8.950694], "holes": 9}
+{"id": "w38847337", "name": "Golf Club Widukind-Land", "center": [52.167406, 8.76836], "bbox": [52.162076, 8.755372, 52.172711, 8.777006], "holes": 18}
+{"id": "w38991539", "name": "Golfclub Altrhein Rastatt", "center": [48.870266, 8.14218], "bbox": [48.868585, 8.1396, 48.871824, 8.145196], "holes": 9}
+{"id": "w39166142", "name": "Golfclub Gröbernhof", "center": [48.335687, 8.058727], "bbox": [48.331879, 8.054382, 48.339488, 8.064291], "holes": 13}
+{"id": "w39166143", "name": "Golfclub Gröbernhof", "center": [48.336974, 8.053518], "bbox": [48.334201, 8.049515, 48.339564, 8.057185], "holes": 5}
+{"id": "w39645684", "name": "New Course Röderwiesen", "center": [50.249, 8.580998], "bbox": [50.245873, 8.576547, 50.252207, 8.591807], "holes": 15}
+{"id": "r17673378", "name": "Golfpark Dessau", "center": [51.824561, 12.205161], "bbox": [51.823255, 12.196556, 51.830083, 12.211962], "holes": 9}
+{"id": "w40812117", "name": "Golf Club Munster e.V.", "center": [52.991402, 10.165545], "bbox": [52.989379, 10.160421, 52.993742, 10.172872], "holes": 9}
+{"id": "r2085955", "name": "Golfclub Hamburg-Walddörfer", "center": [53.682073, 10.181488], "bbox": [53.679908, 10.173125, 53.68675, 10.198916], "holes": 18}
+{"id": "w41087881", "name": "Golfclub Heidelberg-Lobenfeld", "center": [49.366777, 8.86824], "bbox": [49.359066, 8.858336, 49.374292, 8.875659], "holes": 18}
+{"id": "w41756708", "name": "Golfanlage Berchtesgadener Land", "center": [47.844772, 12.907073], "bbox": [47.839698, 12.899244, 47.849858, 12.91711], "holes": 18}
+{"id": "w42013240", "name": "Golfclub Barbarossa Kaiserslautern", "center": [49.478364, 7.574191], "bbox": [49.472481, 7.562041, 49.484293, 7.588422], "holes": 18}
+{"id": "r3337351", "name": "Golfclub Schloss Reichertshausen", "center": [48.459803, 11.497019], "bbox": [48.454985, 11.488134, 48.464926, 11.505303], "holes": 18}
+{"id": "w42772766", "name": "Hanseatischer Golfclub Greifswald e.V.", "center": [54.101549, 13.335268], "bbox": [54.098728, 13.329958, 54.104651, 13.340779], "holes": 4}
+{"id": "r2674919", "name": "Golfplatz Adendorf", "center": [53.29322, 10.456686], "bbox": [53.290816, 10.439947, 53.297432, 10.461954], "holes": 27}
+{"id": "w43111559", "name": "Golf Club Wasserburg Anholt", "center": [51.838906, 6.430136], "bbox": [51.834285, 6.42186, 51.843683, 6.443546], "holes": 18}
+{"id": "w43992032", "name": "Golfclub Schloss Monrepos", "center": [48.92069, 9.162344], "bbox": [48.915649, 9.158952, 48.9258, 9.168427], "holes": 10}
+{"id": "w43992043", "name": "Golfclub Schloss Monrepos", "center": [48.925331, 9.158167], "bbox": [48.923388, 9.152387, 48.927404, 9.163243], "holes": 7}
+{"id": "w44110551", "name": "Golfplatz Plöner See", "center": [54.109201, 10.509404], "bbox": [54.10735, 10.503579, 54.111223, 10.515253], "holes": 9}
+{"id": "w44479832", "name": "Golfclub Habichtswald e.V.", "center": [52.257101, 7.87389], "bbox": [52.253729, 7.861925, 52.260532, 7.882081], "holes": 18}
+{"id": "w44590100", "name": "Golf Club Grevenmühle", "center": [51.282819, 6.930839], "bbox": [51.278073, 6.92108, 51.2879, 6.94076], "holes": 18}
+{"id": "w45172385", "name": "Golfclub Hahn", "center": [49.945401, 7.280141], "bbox": [49.942196, 7.274962, 49.948664, 7.286374], "holes": 9}
+{"id": "w47616977", "name": "Golfclub Burg Zievel", "center": [50.619125, 6.724287], "bbox": [50.614282, 6.717001, 50.623989, 6.738145], "holes": 35}
+{"id": "w48718893", "name": "Golfclub Hünxerwald", "center": [51.628473, 6.803577], "bbox": [51.622685, 6.795175, 51.634312, 6.808673], "holes": 18}
+{"id": "w48775628", "name": "Land-Golf-Club Schloss Moyland e.V.", "center": [51.750189, 6.22134], "bbox": [51.745786, 6.217514, 51.754555, 6.232588], "holes": 9}
+{"id": "w48775635", "name": "Land-Golf-Club Schloss Moyland e.V.", "center": [51.752318, 6.21163], "bbox": [51.749501, 6.206554, 51.754969, 6.216495], "holes": 9}
+{"id": "w49215185", "name": "Golfclub Wörthsee", "center": [48.080663, 11.218906], "bbox": [48.075081, 11.210838, 48.086313, 11.225707], "holes": 11}
+{"id": "w50137303", "name": "Krefelder Golfclub e.V.", "center": [51.328928, 6.649863], "bbox": [51.322922, 6.642828, 51.334657, 6.655301], "holes": 1}
+{"id": "w50168100", "name": "Fehmarngolf", "center": [54.40587, 11.166815], "bbox": [54.402004, 11.159776, 54.409726, 11.173819], "holes": 18}
+{"id": "w50168151", "name": "Golf-Kurzloch-Platz Wulfener Hals", "center": [54.404208, 11.173252], "bbox": [54.402357, 11.171256, 54.406119, 11.17444], "holes": 9}
+{"id": "w51194139", "name": "Fontane Course", "center": [52.413976, 12.8636], "bbox": [52.409578, 12.857891, 52.418956, 12.874345], "holes": 18}
+{"id": "w51203454", "name": "Golfclub Neckartal e.V.", "center": [48.871606, 9.211529], "bbox": [48.866508, 9.19903, 48.876754, 9.222257], "holes": 18}
+{"id": "w51666877", "name": "Old Course", "center": [50.226502, 8.626668], "bbox": [50.225735, 8.625287, 50.227366, 8.628355], "holes": 6}
+{"id": "w51675886", "name": "Ostsee Golf Resort Wittenbeck", "center": [54.124267, 11.783145], "bbox": [54.118415, 11.776168, 54.130137, 11.78934], "holes": 26}
+{"id": "w52902863", "name": "Golfclub Haan-Duesseltal", "center": [51.237499, 7.007024], "bbox": [51.232192, 7.002806, 51.242996, 7.018741], "holes": 18}
+{"id": "w54599360", "name": "Golfclub Erlangen e.V.", "center": [49.598015, 11.185199], "bbox": [49.593231, 11.174058, 49.602783, 11.190823], "holes": 18}
+{"id": "w55274378", "name": "Golf Club Erfurt", "center": [51.008519, 10.915597], "bbox": [51.00551, 10.911803, 51.011304, 10.919803], "holes": 9}
+{"id": "w56320496", "name": "Mecklenburg-Vorpommern-Platzes", "center": [54.107428, 13.095604], "bbox": [54.101321, 13.078704, 54.113715, 13.104993], "holes": 18}
+{"id": "r1246110", "name": "Rethmar Golf", "center": [52.302513, 9.996089], "bbox": [52.297581, 9.990317, 52.307446, 10.008606], "holes": 17}
+{"id": "w57363244", "name": "Ruhr-Golf", "center": [51.431139, 7.287509], "bbox": [51.427857, 7.284578, 51.434546, 7.290962], "holes": 11}
+{"id": "w57738883", "name": "Mittelrheinischer Golfclub Bad Ems e.V.", "center": [50.361996, 7.694795], "bbox": [50.35762, 7.68088, 50.366345, 7.704941], "holes": 6}
+{"id": "w57832703", "name": "Golfclub Bad Herrenalb-Bernbach e.V", "center": [48.813529, 8.431092], "bbox": [48.809681, 8.425445, 48.817605, 8.4378], "holes": 9}
+{"id": "r11174885", "name": "Golfclub Rhein-Sieg e.V.", "center": [50.751684, 7.268994], "bbox": [50.74914, 7.258325, 50.759869, 7.282221], "holes": 18}
+{"id": "w58672574", "name": "Golfclub Oberrot-Frankenberg", "center": [49.038143, 9.676542], "bbox": [49.034572, 9.669031, 49.041634, 9.680903], "holes": 9}
+{"id": "w58692906", "name": "Golf Club Föhr e.V.", "center": [54.687963, 8.519201], "bbox": [54.683626, 8.510414, 54.69235, 8.528681], "holes": 27}
+{"id": "w59606480", "name": "Golfclub Rittergut Rothenbergerhaus e.V.", "center": [51.576228, 10.369605], "bbox": [51.571991, 10.361913, 51.580531, 10.37785], "holes": 18}
+{"id": "w59870317", "name": "Golf Club Altenhof", "center": [54.434715, 9.867483], "bbox": [54.427828, 9.858487, 54.441583, 9.880595], "holes": 18}
+{"id": "w60402101", "name": "Golfgelände Birkenhof", "center": [48.584165, 7.83848], "bbox": [48.58076, 7.832981, 48.587673, 7.840806], "holes": 9}
+{"id": "w60546413", "name": "Woodland", "center": [49.456544, 7.602795], "bbox": [49.451131, 7.592742, 49.46172, 7.610084], "holes": 18}
+{"id": "w61406396", "name": "Golf & Landclub Gut Uhlenhorst – Kurzplatz", "center": [54.41769, 10.138505], "bbox": [54.416289, 10.132683, 54.419106, 10.139477], "holes": 9}
+{"id": "w61693640", "name": "Golfsportclub Rheine/Mesum Gut Winterbrock", "center": [52.208746, 7.465128], "bbox": [52.202635, 7.454208, 52.214818, 7.475567], "holes": 18}
+{"id": "w61884103", "name": "Golfclub Hofgut Praforst e.V.", "center": [50.652227, 9.7313], "bbox": [50.646029, 9.721942, 50.658699, 9.7417], "holes": 9}
+{"id": "w64511329", "name": "Golf and Country Club Gut Bissenmoor e.V.", "center": [53.897442, 9.859202], "bbox": [53.892182, 9.851727, 53.903015, 9.86931], "holes": 18}
+{"id": "w64511337", "name": "Golfclub Bad Bramstedt e.V.", "center": [53.90058, 9.885925], "bbox": [53.894281, 9.882806, 53.906822, 9.889603], "holes": 9}
+{"id": "w67906558", "name": "Golfclub Gut Hahues zu Telgte", "center": [51.983372, 7.841222], "bbox": [51.979556, 7.832472, 51.987218, 7.848453], "holes": 12}
+{"id": "r12836011", "name": "Golfclub Sauerland e.V.", "center": [51.424515, 7.982506], "bbox": [51.422075, 7.974159, 51.427005, 7.985851], "holes": 10}
+{"id": "w70238001", "name": "Golfclub Eisenach im Wartburgkreis e.V.", "center": [50.98904, 10.433757], "bbox": [50.984335, 10.425835, 50.992354, 10.440229], "holes": 18}
+{"id": "w70298602", "name": "Golfplatz Isernhagen", "center": [52.459293, 9.874057], "bbox": [52.453231, 9.86395, 52.465321, 9.882805], "holes": 18}
+{"id": "w74553350", "name": "Golfclub Hof e.V.", "center": [50.347367, 11.961049], "bbox": [50.34211, 11.951936, 50.352679, 11.968176], "holes": 18}
+{"id": "w74767236", "name": "Golfclub Sieben Berge e.V.", "center": [52.05498, 9.790864], "bbox": [52.048808, 9.782558, 52.058814, 9.796205], "holes": 2}
+{"id": "w75925505", "name": "Golfclub Brilon e.V.", "center": [51.384526, 8.591714], "bbox": [51.379904, 8.585936, 51.389192, 8.593316], "holes": 9}
+{"id": "r8444004", "name": "Golfclub Siegerland e.V.", "center": [50.950953, 7.942416], "bbox": [50.94777, 7.931533, 50.954262, 7.956742], "holes": 18}
+{"id": "w76922539", "name": "Golf-Club Sylt e.V.", "center": [54.940718, 8.343679], "bbox": [54.935164, 8.334214, 54.945271, 8.349373], "holes": 18}
+{"id": "w78139213", "name": "Golf-Club Buchholz-Nordheide e.V.", "center": [53.296555, 9.888034], "bbox": [53.291705, 9.881265, 53.301499, 9.894283], "holes": 18}
+{"id": "r3348131", "name": "Golf Club Leitershofen", "center": [48.366875, 10.834848], "bbox": [48.363153, 10.827968, 48.369703, 10.838692], "holes": 9}
+{"id": "w83480803", "name": "Repetal (öff. 6-Loch)", "center": [51.107063, 7.960368], "bbox": [51.105449, 7.958024, 51.108551, 7.962722], "holes": 6}
+{"id": "w84646052", "name": "Golfplatz Haxterhöhe Links", "center": [51.695142, 8.783058], "bbox": [51.689224, 8.775783, 51.70139, 8.788909], "holes": 18}
+{"id": "r22018952", "name": "Golfclub Erzgebirge - Golfpark Gahlenz", "center": [50.829994, 13.203497], "bbox": [50.827968, 13.196013, 50.83546, 13.217381], "holes": 18}
+{"id": "w88015906", "name": null, "center": [52.533184, 7.27733], "bbox": [52.530839, 7.276366, 52.535472, 7.281357], "holes": 3}
+{"id": "r4260521", "name": "Golfclub Am Hockenberg", "center": [53.368055, 9.975347], "bbox": [53.363806, 9.961209, 53.372317, 9.983909], "holes": 17}
+{"id": "w88985620", "name": "Golfclub Glashofen-Neusaß e. V.", "center": [49.615754, 9.336309], "bbox": [49.609628, 9.331026, 49.621865, 9.347734], "holes": 27}
+{"id": "w89289823", "name": "Golfclub Hamm", "center": [51.602013, 7.819186], "bbox": [51.597735, 7.814328, 51.606226, 7.829378], "holes": 18}
+{"id": "w89485483", "name": "Küsten-Golfclub \"Hohe Klint\" Cuxhaven", "center": [53.802846, 8.597464], "bbox": [53.799329, 8.585193, 53.806352, 8.608284], "holes": 21}
+{"id": "w89547398", "name": "Golf-Club St. Dionys", "center": [53.328088, 10.408588], "bbox": [53.321595, 10.398027, 53.333422, 10.414445], "holes": 18}
+{"id": "w89970081", "name": "Golfclub Miltenberg-Erftal", "center": [49.656919, 9.386652], "bbox": [49.649316, 9.375114, 49.664555, 9.390881], "holes": 37}
+{"id": "w90215299", "name": "Golfclub am Meer", "center": [53.209345, 7.992522], "bbox": [53.208132, 7.986778, 53.210281, 7.998027], "holes": 3}
+{"id": "w91152403", "name": "Marine-Golf-Club Sylt", "center": [54.924602, 8.341698], "bbox": [54.92047, 8.331108, 54.928295, 8.351972], "holes": 18}
+{"id": "w91229270", "name": "Golf Club Maria Bildhausen", "center": [50.277952, 10.304353], "bbox": [50.270655, 10.292703, 50.285211, 10.319557], "holes": 24}
+{"id": "w91926929", "name": "Hamelner Golfclub", "center": [52.071104, 9.242933], "bbox": [52.068966, 9.236001, 52.073386, 9.248636], "holes": 18}
+{"id": "w92271844", "name": "Golfclub Tecklenburgerland e.V.", "center": [52.217936, 7.784645], "bbox": [52.215209, 7.773737, 52.22069, 7.788289], "holes": 8}
+{"id": "w92465358", "name": "Hamelner Golfclub", "center": [52.066323, 9.266086], "bbox": [52.061251, 9.245856, 52.070612, 9.267488], "holes": 12}
+{"id": "w93640088", "name": "Golf Club Würzburg", "center": [49.742971, 9.938423], "bbox": [49.737814, 9.932806, 49.7481, 9.945649], "holes": 18}
+{"id": "w94512503", "name": "Artland Golfclub", "center": [52.480941, 7.884923], "bbox": [52.47595, 7.871787, 52.485937, 7.88867], "holes": 18}
+{"id": "r1377199", "name": "Golfclub Bruchsal e. V.", "center": [49.106673, 8.613278], "bbox": [49.101333, 8.604336, 49.112116, 8.622049], "holes": 27}
+{"id": "w95341191", "name": "STAN EBY 18-Loch Golfplatz", "center": [52.252563, 14.015492], "bbox": [52.245729, 14.009374, 52.259422, 14.02319], "holes": 18}
+{"id": "w95396767", "name": "ARNOLD PALMER 18-Loch Golfplatz", "center": [52.243881, 14.028885], "bbox": [52.238832, 14.025035, 52.248807, 14.032856], "holes": 9}
+{"id": "w95396775", "name": null, "center": [52.236745, 14.016896], "bbox": [52.231825, 14.01124, 52.241438, 14.024018], "holes": 16}
+{"id": "w95396783", "name": "FALDO COURSE BERLIN 18-Loch Golfplatz", "center": [52.245838, 14.02181], "bbox": [52.239522, 14.016824, 52.252156, 14.027943], "holes": 11}
+{"id": "w95877523", "name": null, "center": [51.594212, 6.750841], "bbox": [51.591282, 6.740617, 51.597158, 6.755109], "holes": 9}
+{"id": "w96185578", "name": "Golfanlage Tegernbach", "center": [48.268572, 11.083048], "bbox": [48.264393, 11.076441, 48.272728, 11.090081], "holes": 18}
+{"id": "w96293715", "name": "Golf-Club Wildeshauser Geest e.V.", "center": [52.915345, 8.382461], "bbox": [52.912184, 8.378491, 52.917468, 8.392031], "holes": 9}
+{"id": "w96348328", "name": "Golfpark Kurpfalz", "center": [49.404072, 8.382843], "bbox": [49.399444, 8.374444, 49.408267, 8.393078], "holes": 1}
+{"id": "w96364635", "name": "Golfclub Schweinfurt e. V.", "center": [50.096454, 10.357823], "bbox": [50.091842, 10.34811, 50.101087, 10.367551], "holes": 48}
+{"id": "w96952522", "name": "Golfplatz Maximilianenhof", "center": [50.867912, 8.810969], "bbox": [50.861674, 8.805663, 50.874301, 8.817548], "holes": 36}
+{"id": "w96988894", "name": "Golfclub Velbert Gut Kuhlendahl", "center": [51.329796, 7.083529], "bbox": [51.326455, 7.076595, 51.333198, 7.090103], "holes": 18}
+{"id": "w97141471", "name": "Golfclub Bad Neuenahr-Ahrweiler", "center": [50.564348, 7.19224], "bbox": [50.560602, 7.181548, 50.567972, 7.202154], "holes": 18}
+{"id": "w97249759", "name": "Golf- und Landclub Buchenhof Hetzbach", "center": [49.596197, 8.978881], "bbox": [49.593105, 8.974994, 49.599301, 8.987088], "holes": 9}
+{"id": "w98469352", "name": "Kosaido International Golf Club Düsseldorf", "center": [51.250898, 6.925955], "bbox": [51.246458, 6.918898, 51.255625, 6.93163], "holes": 2}
+{"id": "w98504376", "name": "Golfclub Erding-Grünbach e. V.", "center": [48.329096, 12.010978], "bbox": [48.323696, 12.006638, 48.334509, 12.020342], "holes": 19}
+{"id": "w100602150", "name": "Golfclub Beuerberg", "center": [47.817349, 11.427337], "bbox": [47.810751, 11.420923, 47.82392, 11.435208], "holes": 18}
+{"id": "w100768806", "name": "Golfclub Segeberg - Gut Wensin", "center": [53.987219, 10.413111], "bbox": [53.981931, 10.406523, 53.992589, 10.419891], "holes": 18}
+{"id": "w101994596", "name": "Golfen In Herdecke", "center": [51.425545, 7.4459], "bbox": [51.423313, 7.440751, 51.427793, 7.448552], "holes": 9}
+{"id": "w102024399", "name": "Golf Resort Semlin am See", "center": [52.641666, 12.391333], "bbox": [52.634111, 12.385955, 52.649331, 12.411], "holes": 27}
+{"id": "r3836186", "name": "Golfpark Soltau", "center": [52.959389, 9.836406], "bbox": [52.954142, 9.82759, 52.964846, 9.842327], "holes": 18}
+{"id": "w103190846", "name": "Golfclub Schlossberg", "center": [48.604203, 12.650726], "bbox": [48.597649, 12.646929, 48.610738, 12.659567], "holes": 9}
+{"id": "r155477", "name": "Golfclub Raffelberg", "center": [51.433329, 6.831975], "bbox": [51.432187, 6.825104, 51.440648, 6.836319], "holes": 18}
+{"id": "w103552356", "name": "Golfpark Landau", "center": [48.659202, 12.731403], "bbox": [48.655487, 12.728963, 48.662982, 12.74408], "holes": 2}
+{"id": "w103758835", "name": "Golfclub Hammetweil", "center": [48.57538, 9.220299], "bbox": [48.570713, 9.211694, 48.580052, 9.228761], "holes": 18}
+{"id": "w104045542", "name": "Golfclub Bodensee-Weissensberg", "center": [47.595844, 9.72515], "bbox": [47.589716, 9.717815, 47.601971, 9.73047], "holes": 18}
+{"id": "r3349830", "name": "Golf Club Höslwang im Chiemgau", "center": [47.96529, 12.332327], "bbox": [47.960802, 12.326308, 47.969758, 12.343641], "holes": 9}
+{"id": "w105261373", "name": "Golfclub Plauen e.V.", "center": [50.567861, 12.135916], "bbox": [50.56271, 12.13147, 50.572844, 12.14105], "holes": 27}
+{"id": "w105325995", "name": "Golfclub Gernsheim", "center": [49.78452, 8.526816], "bbox": [49.778834, 8.518206, 49.790106, 8.534927], "holes": 70}
+{"id": "r453389", "name": "Golfclub Römerhof", "center": [50.733747, 6.96155], "bbox": [50.728348, 6.952663, 50.739164, 6.973892], "holes": 27}
+{"id": "w106621705", "name": "Bielefelder Golfclub", "center": [52.027884, 8.455759], "bbox": [52.021136, 8.451233, 52.033906, 8.464635], "holes": 18}
+{"id": "w107091842", "name": "Golfanlage Bergkramerhof", "center": [47.910661, 11.401446], "bbox": [47.904545, 11.397816, 47.916716, 11.41645], "holes": 18}
+{"id": "w107541910", "name": "Golfclub Büsum Dithmarschen e.V.", "center": [54.139026, 8.945792], "bbox": [54.135672, 8.927283, 54.141923, 8.962098], "holes": 18}
+{"id": "w107888412", "name": "Golfplatz Main-Spessart", "center": [49.84274, 9.569747], "bbox": [49.837199, 9.562127, 49.848229, 9.579885], "holes": 23}
+{"id": "w107898648", "name": "Swin Golf-Anlage Am Neuen Maarhof", "center": [50.461707, 7.181348], "bbox": [50.459481, 7.178366, 50.463877, 7.183835], "holes": 18}
+{"id": "w108344718", "name": "Golfanlage Bad Münstereifel", "center": [50.571755, 6.728007], "bbox": [50.568197, 6.718808, 50.575259, 6.738479], "holes": 18}
+{"id": "w108501296", "name": "Golf Platz Dübener Heide", "center": [51.525299, 12.572421], "bbox": [51.519507, 12.562157, 51.53112, 12.58055], "holes": 24}
+{"id": "w109433078", "name": "Golfclub Mudau e.V.", "center": [49.546257, 9.196775], "bbox": [49.539989, 9.187018, 49.55258, 9.204512], "holes": 17}
+{"id": "w109987834", "name": "Golfclub Bayreuth", "center": [49.953597, 11.634576], "bbox": [49.948511, 11.628401, 49.95854, 11.649472], "holes": 18}
+{"id": "r22111454", "name": "Golf-Club Harz e.V.", "center": [51.880479, 10.546141], "bbox": [51.878142, 10.523989, 51.892593, 10.552449], "holes": 18}
+{"id": "w110517739", "name": "Golf Club Verden", "center": [52.976361, 9.276646], "bbox": [52.970672, 9.261698, 52.982088, 9.288747], "holes": 32}
+{"id": "w111136442", "name": "Golf- und Landclub Ahaus e.V.", "center": [52.11161, 6.923742], "bbox": [52.104848, 6.90731, 52.118502, 6.931413], "holes": 28}
+{"id": "w113063862", "name": "Golfklub Brückhausen", "center": [51.896472, 7.798278], "bbox": [51.890277, 7.791781, 51.902794, 7.805594], "holes": 18}
+{"id": "w113253486", "name": "Europäischer Golfclub Elmpter Wald e.V.", "center": [51.186618, 6.107908], "bbox": [51.181419, 6.093345, 51.191777, 6.122721], "holes": 19}
+{"id": "w113340639", "name": "Golfplatz Steißlingen", "center": [47.817158, 8.902732], "bbox": [47.811631, 8.893146, 47.822639, 8.906255], "holes": 24}
+{"id": "w113429072", "name": "Golfplatz Reichshof Hassel", "center": [50.962153, 7.737882], "bbox": [50.956138, 7.73031, 50.968258, 7.744191], "holes": 4}
+{"id": "w113595024", "name": "Golfclub Lüdersburg", "center": [53.324984, 10.562941], "bbox": [53.318556, 10.545271, 53.331466, 10.582807], "holes": 36}
+{"id": "w114347645", "name": "Golfclub Herzogstadt Celle", "center": [52.6595, 10.16277], "bbox": [52.6541, 10.145561, 52.664867, 10.168499], "holes": 18}
+{"id": "w114460740", "name": "Golfanlage Patting-Hochriesblick", "center": [47.819358, 12.235062], "bbox": [47.816541, 12.230332, 47.822522, 12.240094], "holes": 4}
+{"id": "w114727722", "name": "Golfclub \"Reichsstadt Bad Windsheim\"", "center": [49.51053, 10.387589], "bbox": [49.504883, 10.375589, 49.516239, 10.399088], "holes": 18}
+{"id": "w116455462", "name": "Golf und Country Club Velderhof", "center": [51.046058, 6.752854], "bbox": [51.040003, 6.739769, 51.052111, 6.765062], "holes": 27}
+{"id": "w116937252", "name": "Golf Club Teck e.V.", "center": [48.651904, 9.547531], "bbox": [48.650607, 9.542298, 48.653304, 9.55455], "holes": 9}
+{"id": "w117277024", "name": "Golf-Club Konstanz e.V.", "center": [47.759694, 9.092452], "bbox": [47.754233, 9.085331, 47.76506, 9.099578], "holes": 22}
+{"id": "w117576093", "name": "Golf Club Tietlingen", "center": [52.871305, 9.65518], "bbox": [52.867031, 9.647764, 52.875178, 9.662613], "holes": 18}
+{"id": "w118164773", "name": "Öffentlicher 6-Loch Kurzplatz", "center": [54.061103, 9.788831], "bbox": [54.059855, 9.785549, 54.062243, 9.791787], "holes": 6}
+{"id": "w118610295", "name": "Golfclub Brodauer Mühle", "center": [54.124556, 10.873504], "bbox": [54.121899, 10.867725, 54.127338, 10.881266], "holes": 8}
+{"id": "w118610296", "name": "Golfclub Brodauer Mühle", "center": [54.123891, 10.863932], "bbox": [54.120045, 10.857449, 54.127715, 10.873156], "holes": 10}
+{"id": "w118726484", "name": "Golfplatz am Steinhuder Meer", "center": [52.498539, 9.288612], "bbox": [52.492786, 9.280271, 52.504219, 9.298847], "holes": 33}
+{"id": "w119442124", "name": "Golfanlage Gut Frielinghausen", "center": [51.314706, 7.235926], "bbox": [51.310006, 7.226664, 51.319356, 7.243547], "holes": 18}
+{"id": "w120474922", "name": "Golfclub Münster-Tinnen e.V.", "center": [51.895404, 7.546352], "bbox": [51.889019, 7.53477, 51.901778, 7.556512], "holes": 27}
+{"id": "w121080874", "name": "Golf Club Rhein-Wied e.V.", "center": [50.466429, 7.557338], "bbox": [50.462069, 7.551261, 50.470835, 7.563868], "holes": 18}
+{"id": "w122098304", "name": "Osnabrücker Golf Club", "center": [52.289745, 8.199905], "bbox": [52.285972, 8.190261, 52.29334, 8.206818], "holes": 18}
+{"id": "w123599296", "name": "Golfclub Mettmann e.V.", "center": [51.277487, 6.985303], "bbox": [51.272479, 6.980623, 51.282557, 7.001413], "holes": 18}
+{"id": "r1780953", "name": "Golfanlage Clostermanns Hof", "center": [50.81715, 7.076729], "bbox": [50.811201, 7.067643, 50.823157, 7.084301], "holes": 18}
+{"id": "w127253862", "name": "Deinster Geest Golfschule", "center": [53.529464, 9.427127], "bbox": [53.52711, 9.424677, 53.531199, 9.429983], "holes": 1}
+{"id": "w128203140", "name": "Golfplatz Bad Waldsee", "center": [47.933286, 9.772513], "bbox": [47.92481, 9.762852, 47.941816, 9.789743], "holes": 36}
+{"id": "w129357835", "name": "Beckenbauer Golf Course", "center": [48.410708, 13.194387], "bbox": [48.407941, 13.183647, 48.413456, 13.211504], "holes": 18}
+{"id": "r16363802", "name": "Golfclub Reinfeld", "center": [53.849807, 10.506142], "bbox": [53.843625, 10.501737, 53.851881, 10.511116], "holes": 9}
+{"id": "w129831674", "name": "Golf Club Wiesensee", "center": [50.583302, 8.001087], "bbox": [50.579081, 7.993834, 50.587464, 8.017175], "holes": 5}
+{"id": "w130407388", "name": "Golfclub Winterberg", "center": [51.202945, 8.508003], "bbox": [51.200606, 8.504166, 51.205441, 8.513849], "holes": 4}
+{"id": "w130708191", "name": "Förde-Golf-Club e.V. Glücksburg", "center": [54.834166, 9.594901], "bbox": [54.828348, 9.58406, 54.839823, 9.602574], "holes": 18}
+{"id": "w130873543", "name": "Golfclub Rügen e.V.", "center": [54.346441, 13.372502], "bbox": [54.340326, 13.364202, 54.35243, 13.381213], "holes": 18}
+{"id": "w133252543", "name": "Jakobsberg Golfplatz", "center": [50.258161, 7.604993], "bbox": [50.253127, 7.593803, 50.263186, 7.617086], "holes": 18}
+{"id": "w135342488", "name": "Golfclub Owingen-Überlingen", "center": [47.793852, 9.16927], "bbox": [47.788705, 9.162492, 47.799026, 9.17583], "holes": 18}
+{"id": "r1825283", "name": "MARITIM Golfpark Ostsee", "center": [53.968837, 10.810361], "bbox": [53.962173, 10.796934, 53.975289, 10.818461], "holes": 8}
+{"id": "w137473052", "name": "Golf Club Baden-Baden e.V.", "center": [48.746168, 8.212892], "bbox": [48.741866, 8.204514, 48.750474, 8.217696], "holes": 18}
+{"id": "w139144011", "name": "Swin-Golf Gut Vehr", "center": [52.679072, 7.944252], "bbox": [52.677481, 7.939489, 52.68063, 7.94711], "holes": 18}
+{"id": "w142302526", "name": "Golfclub Meerbusch e.V.", "center": [51.253621, 6.668993], "bbox": [51.250628, 6.656375, 51.256661, 6.676305], "holes": 1}
+{"id": "r16339429", "name": "Golfclub Obere Alp", "center": [47.766088, 8.369136], "bbox": [47.761843, 8.359716, 47.772124, 8.376907], "holes": 9}
+{"id": "w143875366", "name": "Freiburger Golfclub", "center": [47.977466, 7.921513], "bbox": [47.974014, 7.91446, 47.980875, 7.935387], "holes": 12}
+{"id": "w144340882", "name": "Golfanlage Zollmühle", "center": [49.082603, 10.966059], "bbox": [49.073674, 10.962005, 49.091849, 10.976147], "holes": 18}
+{"id": "w144668647", "name": "Golfclub Berchtesgaden", "center": [47.636358, 13.035746], "bbox": [47.633951, 13.031857, 47.638769, 13.044204], "holes": 10}
+{"id": "w144819217", "name": "Golf Club Hamburg-Holm", "center": [53.625371, 9.712463], "bbox": [53.618219, 9.692687, 53.632625, 9.726113], "holes": 27}
+{"id": "w145438846", "name": "Vestischer Golfclub Recklinghausen", "center": [51.637474, 7.150094], "bbox": [51.629398, 7.144615, 51.645496, 7.156968], "holes": 18}
+{"id": "w145509247", "name": "Golf Valley Golfplatz München", "center": [47.86916, 11.7298], "bbox": [47.863635, 11.720785, 47.87406, 11.73865], "holes": 9}
+{"id": "r14187760", "name": "Golf-Club Bensheim", "center": [49.667449, 8.591784], "bbox": [49.661846, 8.585027, 49.670179, 8.602091], "holes": 18}
+{"id": "w147925111", "name": "Golfrange München-Germering", "center": [48.113549, 11.346158], "bbox": [48.110309, 11.340351, 48.117058, 11.351624], "holes": 36}
+{"id": "w148941373", "name": "Golf-Club Hamburg Wendlohe e.V.", "center": [53.657102, 9.941207], "bbox": [53.652374, 9.932005, 53.662205, 9.9505], "holes": 9}
+{"id": "w149209628", "name": "Golfclub Schloss Myllendonk e.V.", "center": [51.206891, 6.494629], "bbox": [51.202917, 6.488132, 51.21191, 6.50073], "holes": 18}
+{"id": "r7083742", "name": "Freizeit&Sport Paulushofen", "center": [49.013412, 11.49007], "bbox": [49.011544, 11.487403, 49.014807, 11.492402], "holes": 18}
+{"id": "w150420278", "name": "Golf Club Gut Lärchenhof", "center": [51.040251, 6.78955], "bbox": [51.034452, 6.781301, 51.046778, 6.795755], "holes": 18}
+{"id": "r3347328", "name": "Golfplatz Pottenstein", "center": [49.754023, 11.409825], "bbox": [49.746636, 11.397545, 49.762061, 11.419547], "holes": 17}
+{"id": "w152192720", "name": "Golfplatz Schwanhof", "center": [49.58875, 12.115905], "bbox": [49.584692, 12.098504, 49.592824, 12.128053], "holes": 18}
+{"id": "r3347298", "name": "Golf-Club Furth im Wald", "center": [49.327474, 12.826776], "bbox": [49.321735, 12.807217, 49.332728, 12.831321], "holes": 18}
+{"id": "w155603109", "name": "Golf-Park Winnerod", "center": [50.606687, 8.864653], "bbox": [50.600863, 8.854764, 50.612708, 8.875678], "holes": 27}
+{"id": "w155707890", "name": "Golf Club Achim", "center": [53.032098, 9.094172], "bbox": [53.024379, 9.089674, 53.040075, 9.107847], "holes": 27}
+{"id": "w155711753", "name": "Golf- und Landclub Bad Arolsen", "center": [51.374213, 9.053883], "bbox": [51.370995, 9.051124, 51.377561, 9.059118], "holes": 9}
+{"id": "w157254869", "name": "Golfclub Ostfriesland e.V.", "center": [53.38881, 7.737295], "bbox": [53.38294, 7.718968, 53.394591, 7.743497], "holes": 27}
+{"id": "w157820404", "name": "Golfclub Insel Wangerooge e.V.", "center": [53.78654, 7.912773], "bbox": [53.784152, 7.910623, 53.78926, 7.91406], "holes": 6}
+{"id": "r13512353", "name": "Golf Platz Rheintal Oftersheim", "center": [49.353913, 8.610991], "bbox": [49.350671, 8.602559, 49.357208, 8.621566], "holes": 25}
+{"id": "w158237355", "name": "Golfclub Hofgut Scheibenhardt", "center": [48.972374, 8.366853], "bbox": [48.966175, 8.357267, 48.977897, 8.375568], "holes": 18}
+{"id": "w159648548", "name": "Golfclub Eschenrod", "center": [50.481722, 9.145928], "bbox": [50.47545, 9.141699, 50.487911, 9.153887], "holes": 18}
+{"id": "w159948896", "name": "Bella Vista Golfpark Bad Birnbach", "center": [48.450212, 13.077216], "bbox": [48.444522, 13.070649, 48.455976, 13.09033], "holes": 2}
+{"id": "w161182640", "name": "Golfclub Ruhpolding e.V.", "center": [47.749771, 12.669314], "bbox": [47.742866, 12.662819, 47.756693, 12.677295], "holes": 18}
+{"id": "w161375836", "name": "Golfanlage Gut Sansenhof", "center": [49.687316, 9.108884], "bbox": [49.68309, 9.099842, 49.691595, 9.118184], "holes": 27}
+{"id": "r1444315", "name": "Golf & Country Club Elfrather Mühle e.V.", "center": [51.380695, 6.612279], "bbox": [51.372273, 6.603627, 51.389118, 6.617684], "holes": 18}
+{"id": "w162097909", "name": "Golfanlage Gut Rieden", "center": [48.025081, 11.350861], "bbox": [48.018243, 11.343313, 48.032022, 11.358661], "holes": 27}
+{"id": "w162913504", "name": "Golfplatz An't Diek", "center": [53.740811, 7.498993], "bbox": [53.738121, 7.491521, 53.743336, 7.504054], "holes": 21}
+{"id": "w164930929", "name": "Golfclub Bad Kissingen e.V.", "center": [50.176545, 10.072868], "bbox": [50.169846, 10.06189, 50.18339, 10.0756], "holes": 18}
+{"id": "w165547165", "name": "Golfplatz Amecke 9-Loch-Platz", "center": [51.293844, 7.949963], "bbox": [51.290873, 7.946674, 51.296716, 7.955492], "holes": 2}
+{"id": "w165578263", "name": "Golfclub Marhördt", "center": [49.043048, 9.612587], "bbox": [49.038657, 9.595975, 49.04732, 9.620341], "holes": 18}
+{"id": "r2207349", "name": "Golf Course Bonn St. Augustin", "center": [50.748826, 7.191409], "bbox": [50.746874, 7.185805, 50.760789, 7.211281], "holes": 19}
+{"id": "w166973347", "name": "Golfclub Escheburg", "center": [53.469492, 10.321127], "bbox": [53.464542, 10.312383, 53.474604, 10.332454], "holes": 24}
+{"id": "w168190418", "name": "Green Hill Golf & Eventpark München-Ost", "center": [48.183246, 11.700797], "bbox": [48.181834, 11.697264, 48.184723, 11.706411], "holes": 6}
+{"id": "w170930059", "name": "Golf Club Schönau e.V.", "center": [47.790526, 7.883518], "bbox": [47.788442, 7.879975, 47.792616, 7.887814], "holes": 7}
+{"id": "w171066205", "name": "Golfclub Budersand", "center": [54.764812, 8.293979], "bbox": [54.760325, 8.287446, 54.769267, 8.299743], "holes": 18}
+{"id": "r1761937", "name": "Golfclub Gut Neuzenhof", "center": [49.527218, 8.604024], "bbox": [49.522854, 8.595139, 49.531581, 8.61304], "holes": 18}
+{"id": "w172436226", "name": "Golfclub München-West Odelzhausen", "center": [48.292968, 11.20085], "bbox": [48.287596, 11.194142, 48.298248, 11.209831], "holes": 36}
+{"id": "w173450514", "name": "Golfclub Siegen-Olpe e.V.", "center": [50.9367, 7.853312], "bbox": [50.930864, 7.845695, 50.942713, 7.861689], "holes": 18}
+{"id": "r2333617", "name": "Nordseee-Golfclub Sankt Peter-Ording e.V.", "center": [54.281244, 8.681676], "bbox": [54.279555, 8.665734, 54.282736, 8.689071], "holes": 9}
+{"id": "w175061286", "name": "Golf Gut Berge", "center": [51.347005, 7.363304], "bbox": [51.342723, 7.356143, 51.351335, 7.372912], "holes": 15}
+{"id": "w175934056", "name": "Repetal (18-Loch)", "center": [51.11062, 7.967422], "bbox": [51.099722, 7.960524, 51.121484, 7.985995], "holes": 18}
+{"id": "w177632662", "name": "Golf-Club Großensee", "center": [53.607619, 10.324947], "bbox": [53.601093, 10.316966, 53.614313, 10.333805], "holes": 18}
+{"id": "r3349743", "name": "Golfclub Passau Raßbach", "center": [48.607872, 13.548899], "bbox": [48.603953, 13.544614, 48.611829, 13.567531], "holes": 18}
+{"id": "r4764226", "name": "Golfclub Balmer See-Insel", "center": [53.947651, 14.006333], "bbox": [53.941971, 13.989895, 53.953289, 14.014071], "holes": 36}
+{"id": "r2387355", "name": "Golf Oberstaufen-Steibis", "center": [47.521178, 10.031178], "bbox": [47.51836, 10.019449, 47.525888, 10.036892], "holes": 18}
+{"id": "w179088376", "name": "Golfclub Markgräflerland Kandern e.V.", "center": [47.714566, 7.645825], "bbox": [47.708563, 7.63828, 47.720742, 7.65445], "holes": 18}
+{"id": "r8451373", "name": "Golfclub Magdeburg", "center": [52.153409, 11.688087], "bbox": [52.145672, 11.68124, 52.15551, 11.692011], "holes": 18}
+{"id": "w179437946", "name": "Golf-Club am Sachsenwald", "center": [53.501841, 10.377368], "bbox": [53.496698, 10.36573, 53.507158, 10.384373], "holes": 18}
+{"id": "w179530849", "name": "Golf und Country Club Brunstorf e.V.", "center": [53.501011, 10.433546], "bbox": [53.495014, 10.422549, 53.506866, 10.444579], "holes": 27}
+{"id": "w179673279", "name": "Wentorf-Reinbeker Golf-Club", "center": [53.500353, 10.265634], "bbox": [53.497389, 10.257766, 53.503444, 10.274025], "holes": 18}
+{"id": "w182170465", "name": "Golfpark Hufeisensee", "center": [51.464567, 12.007507], "bbox": [51.459386, 12.002665, 51.469814, 12.016123], "holes": 17}
+{"id": "w182241919", "name": "Golfanlage Talsperre Pöhl", "center": [50.52283, 12.195281], "bbox": [50.519659, 12.192248, 50.525834, 12.198162], "holes": 9}
+{"id": "r2437925", "name": "GC Pfaffing-Wasserburger Land e.V", "center": [48.046302, 12.103535], "bbox": [48.041475, 12.093139, 48.051095, 12.110681], "holes": 18}
+{"id": "r3117415", "name": "Golf-und-Land-Club Berlin-Wannsee", "center": [52.407656, 13.130162], "bbox": [52.405212, 13.120767, 52.416043, 13.139276], "holes": 28}
+{"id": "w184044593", "name": "Berliner Golfclub Stolper Heide", "center": [52.647994, 13.259377], "bbox": [52.640644, 13.250855, 52.655314, 13.268881], "holes": 42}
+{"id": "w186304358", "name": "Golfclub Gut Brettberg", "center": [52.645327, 8.235516], "bbox": [52.641273, 8.22675, 52.649375, 8.242656], "holes": 15}
+{"id": "w186305706", "name": "Golfclub Gut Brettberg", "center": [52.646817, 8.224683], "bbox": [52.645631, 8.221702, 52.648517, 8.228045], "holes": 3}
+{"id": "w186770916", "name": "Golf Club Hanau-Wilhelmsbad", "center": [50.150311, 8.893448], "bbox": [50.145179, 8.886927, 50.155227, 8.900522], "holes": 18}
+{"id": "r3347288", "name": "Golfclub Abenberg", "center": [49.253407, 10.968618], "bbox": [49.247953, 10.964844, 49.261786, 10.983709], "holes": 33}
+{"id": "w188665242", "name": "Golfclub Königshof Sittensen e.V.", "center": [53.272661, 9.483283], "bbox": [53.269176, 9.473145, 53.276429, 9.493102], "holes": 18}
+{"id": "r1780830", "name": "Golf Sankt Urbanus, V-Golf", "center": [50.849909, 7.06208], "bbox": [50.844598, 7.054219, 50.855242, 7.071987], "holes": 21}
+{"id": "w189138648", "name": "Golfanlage Ullersdorf", "center": [51.073686, 13.896952], "bbox": [51.069076, 13.886712, 51.078139, 13.907106], "holes": 18}
+{"id": "w190458087", "name": "Golfplatz Geiselwind", "center": [49.781359, 10.472982], "bbox": [49.776934, 10.467514, 49.785885, 10.480636], "holes": 24}
+{"id": "w190821364", "name": "Golfplatz Werne a.d. Lippe", "center": [51.693981, 7.59966], "bbox": [51.687885, 7.591311, 51.700455, 7.60527], "holes": 18}
+{"id": "r3350437", "name": "Golfclub Anthal - Waginger See", "center": [47.991547, 12.797529], "bbox": [47.98675, 12.794909, 47.993791, 12.805738], "holes": 9}
+{"id": "r2278487", "name": "Münchner Golf Club e.V. - Straßlach", "center": [47.985248, 11.508294], "bbox": [47.979814, 11.487632, 47.991084, 11.512886], "holes": 27}
+{"id": "r4429750", "name": "Golfbaan Brunssummerheide", "center": [50.932274, 6.00929], "bbox": [50.927604, 6.0016, 50.945029, 6.01935], "holes": 3}
+{"id": "r18731247", "name": "Golfplatz Burgwedel", "center": [52.499814, 9.930059], "bbox": [52.496138, 9.922779, 52.507216, 9.942762], "holes": 18}
+{"id": "w196206408", "name": "Jura Golf e.V. Hilzhofen", "center": [49.307171, 11.581508], "bbox": [49.302072, 11.577737, 49.312185, 11.59418], "holes": 10}
+{"id": "w200072704", "name": "Golf Club Bad Bevensen e.V.", "center": [53.104376, 10.594858], "bbox": [53.097612, 10.588093, 53.110241, 10.600346], "holes": 18}
+{"id": "w201375415", "name": "Golf & Country Club Leipzig", "center": [51.374318, 12.618106], "bbox": [51.368431, 12.612956, 51.380199, 12.625547], "holes": 18}
+{"id": "w201541510", "name": "Gut Berge", "center": [51.345934, 7.351615], "bbox": [51.344066, 7.348714, 51.347845, 7.355189], "holes": 3}
+{"id": "w201643615", "name": "Strelasund - Inselcourse", "center": [54.107746, 13.112406], "bbox": [54.102798, 13.100652, 54.112681, 13.116338], "holes": 37}
+{"id": "w202866762", "name": "Golfclub Morsum auf Sylt e.V.", "center": [54.865405, 8.45494], "bbox": [54.860781, 8.448805, 54.871042, 8.465], "holes": 18}
+{"id": "w205898624", "name": "Golfclub Reutlingen-Sonnenbühl", "center": [48.38478, 9.21608], "bbox": [48.377313, 9.210328, 48.392355, 9.230909], "holes": 17}
+{"id": "w207097318", "name": "Golf Club Ostseebad Grömitz e.V.", "center": [54.162575, 10.970594], "bbox": [54.157809, 10.96412, 54.167477, 10.97752], "holes": 18}
+{"id": "w207593688", "name": "Hof Hausen vor der Sonne Golf Club", "center": [50.111578, 8.4614], "bbox": [50.105803, 8.454439, 50.117215, 8.468705], "holes": 24}
+{"id": "w208760397", "name": "Golf Fleesenseen", "center": [53.480025, 12.494038], "bbox": [53.470175, 12.480297, 53.489882, 12.506617], "holes": 63}
+{"id": "w208760398", "name": "Schloss Golf", "center": [53.485014, 12.511916], "bbox": [53.479612, 12.499457, 53.490102, 12.525691], "holes": 36}
+{"id": "r22068699", "name": "Golf Club Gut Grambek e.V.", "center": [53.563722, 10.691647], "bbox": [53.560224, 10.679804, 53.56941, 10.695264], "holes": 18}
+{"id": "w220942977", "name": "GolfPark Gudensberg", "center": [51.169604, 9.34814], "bbox": [51.167576, 9.345554, 51.171583, 9.350546], "holes": 9}
+{"id": "w223094076", "name": "Golf du Rhin", "center": [47.85375, 7.559368], "bbox": [47.844286, 7.555065, 47.863506, 7.562263], "holes": 18}
+{"id": "w225733300", "name": "Golfclub Deggendorf", "center": [48.879384, 13.084392], "bbox": [48.875494, 13.076279, 48.883473, 13.090868], "holes": 18}
+{"id": "w229795856", "name": "Golfclub Schloss Kressbach", "center": [48.471032, 9.045924], "bbox": [48.462029, 9.02804, 48.480026, 9.054418], "holes": 18}
+{"id": "w231908240", "name": "GolfCity München Puchheim", "center": [48.164222, 11.355211], "bbox": [48.161561, 11.349995, 48.166774, 11.360802], "holes": 13}
+{"id": "w234543042", "name": "Golfclub Hatten e.V.", "center": [53.080007, 8.300237], "bbox": [53.07767, 8.294421, 53.082634, 8.305976], "holes": 9}
+{"id": "w238258369", "name": "Golfclub Hamburg-Oberalster", "center": [53.746824, 10.081107], "bbox": [53.739645, 10.070792, 53.75372, 10.089896], "holes": 18}
+{"id": "w239202233", "name": "Panorama Golf", "center": [48.543981, 13.344184], "bbox": [48.537375, 13.333831, 48.550376, 13.351135], "holes": 18}
+{"id": "w240725947", "name": "Zieglers Golfplatz", "center": [48.7216, 11.228399], "bbox": [48.719622, 11.226747, 48.72353, 11.236375], "holes": 9}
+{"id": "w245908855", "name": "Golfpark Rosenhof", "center": [49.906094, 9.110469], "bbox": [49.900849, 9.105255, 49.912921, 9.118122], "holes": 18}
+{"id": "w248537028", "name": "Golf in Wall", "center": [52.828776, 12.967419], "bbox": [52.822576, 12.949728, 52.834156, 12.977356], "holes": 35}
+{"id": "r3357000", "name": "Golfanlage Domtal Mommenheim", "center": [49.873916, 8.289983], "bbox": [49.868939, 8.284599, 49.878283, 8.302032], "holes": 18}
+{"id": "w254318412", "name": "Golfplatz Wasserschloss Westerwinkel", "center": [51.736249, 7.640688], "bbox": [51.728674, 7.631448, 51.743839, 7.651344], "holes": 18}
+{"id": "w255480678", "name": "Golfclub Rittergut Birkhof e.V.", "center": [51.176898, 6.614811], "bbox": [51.169508, 6.603823, 51.184067, 6.621922], "holes": 27}
+{"id": "w255760552", "name": "Göttingen-Kurs", "center": [51.667425, 10.009139], "bbox": [51.660787, 10.00301, 51.674203, 10.01591], "holes": 19}
+{"id": "r3448616", "name": "Golfplatz Mülheim an der Ruhr", "center": [51.369119, 6.851268], "bbox": [51.365386, 6.827555, 51.372882, 6.860264], "holes": 53}
+{"id": "w258769759", "name": "Berliner Golf & Country Club Motzener See", "center": [52.205676, 13.59517], "bbox": [52.197768, 13.587197, 52.21362, 13.606421], "holes": 37}
+{"id": "w263672869", "name": "Golfclub Werdenfels e. V.", "center": [47.514061, 11.099228], "bbox": [47.51006, 11.093056, 47.518295, 11.103136], "holes": 9}
+{"id": "w266423150", "name": "Acamed-Golfplatz", "center": [51.858709, 11.704727], "bbox": [51.854406, 11.702108, 51.862943, 11.707312], "holes": 11}
+{"id": "w267000321", "name": "Swin-Golf", "center": [53.248361, 8.179361], "bbox": [53.246462, 8.178091, 53.250273, 8.181117], "holes": 9}
+{"id": "w271519500", "name": "Golfplatz Stenerberg", "center": [54.64489, 9.864094], "bbox": [54.64326, 9.858128, 54.64678, 9.870569], "holes": 9}
+{"id": "w274284377", "name": "Golfclub Bonn-Godesberg in Wachtberg e.V.", "center": [50.62143, 7.173274], "bbox": [50.614476, 7.165082, 50.628326, 7.17938], "holes": 14}
+{"id": "w277545741", "name": "Golfclub Hof Berg e.V.", "center": [54.753689, 9.02427], "bbox": [54.74959, 9.015334, 54.757798, 9.033969], "holes": 18}
+{"id": "w278900485", "name": "Oldenburgischer Golfclub e.V.", "center": [53.27609, 8.163764], "bbox": [53.269489, 8.158059, 53.281989, 8.170945], "holes": 18}
+{"id": "w283735642", "name": "Golfplatz Zwickau", "center": [50.709003, 12.5185], "bbox": [50.705342, 12.514793, 50.71265, 12.529803], "holes": 9}
+{"id": "r6927508", "name": "Golfclub Möhnesee", "center": [51.488959, 8.193325], "bbox": [51.48305, 8.185582, 51.495039, 8.204735], "holes": 18}
+{"id": "r11035236", "name": "Golfpark Rothenburg Schönbronn", "center": [49.321225, 10.279068], "bbox": [49.316978, 10.271226, 49.325498, 10.290004], "holes": 18}
+{"id": "w303592062", "name": "Golf-Club Freudenstadt e.V.", "center": [48.454241, 8.432254], "bbox": [48.449027, 8.425386, 48.459487, 8.439006], "holes": 18}
+{"id": "r13460412", "name": "Golfclub Westheim", "center": [51.502452, 8.891749], "bbox": [51.496048, 8.886358, 51.504945, 8.901498], "holes": 17}
+{"id": "w304526430", "name": "Golfclub Rittergut Hedwigsburg e.V.", "center": [52.115785, 10.586716], "bbox": [52.112314, 10.58023, 52.119527, 10.593169], "holes": 18}
+{"id": "r2106869", "name": "Golfclub Aschaffenburg", "center": [50.029784, 9.215146], "bbox": [50.027342, 9.201694, 50.037454, 9.219629], "holes": 8}
+{"id": "w307409678", "name": "Golfclub Rheinhessen", "center": [49.854213, 8.022728], "bbox": [49.849883, 8.014305, 49.859671, 8.030996], "holes": 18}
+{"id": "r4217306", "name": "Golfclub Schloss Weitenburg e.V.", "center": [48.444752, 8.815899], "bbox": [48.440476, 8.811957, 48.449092, 8.846733], "holes": 41}
+{"id": "w314683593", "name": "Golf Arena (Driving Range)", "center": [53.531438, 10.203535], "bbox": [53.53055, 10.20166, 53.532473, 10.205389], "holes": 1}
+{"id": "w316931887", "name": "Golfclub Werl e.V.", "center": [51.514828, 7.880964], "bbox": [51.51241, 7.87635, 51.517481, 7.884766], "holes": 10}
+{"id": "r4298372", "name": "Golf- und Freizeitwelt Hochrhein", "center": [47.560393, 7.983026], "bbox": [47.55841, 7.980292, 47.561972, 7.990202], "holes": 9}
+{"id": "r16367182", "name": "Golfpark Jena", "center": [50.92633, 11.509793], "bbox": [50.921791, 11.504681, 50.930582, 11.519261], "holes": 9}
+{"id": "r1852309", "name": "Golfclub Bad Rappenau", "center": [49.257223, 9.113863], "bbox": [49.251253, 9.107625, 49.263013, 9.128413], "holes": 18}
+{"id": "r13685208", "name": null, "center": [51.790185, 9.892222], "bbox": [51.787815, 9.884696, 51.793458, 9.897896], "holes": 18}
+{"id": "r3346902", "name": "St. Eurach Land- und Golf Club", "center": [47.786594, 11.346822], "bbox": [47.782116, 11.331842, 47.793706, 11.350238], "holes": 18}
+{"id": "w333806842", "name": "Golf Club Hösel Nordplatz", "center": [51.327258, 6.926017], "bbox": [51.322096, 6.918721, 51.332508, 6.930853], "holes": 18}
+{"id": "w333806851", "name": "Golf Club Hösel Südplatz", "center": [51.325544, 6.930957], "bbox": [51.318656, 6.915888, 51.332299, 6.934153], "holes": 18}
+{"id": "w338001461", "name": "Golf Club Heilbronn-Hohenlohe", "center": [49.242788, 9.5156], "bbox": [49.236904, 9.506271, 49.248999, 9.526079], "holes": 27}
+{"id": "w347711546", "name": "Thüringer Golfclub \"Drei Gleichen\" Mühlberg", "center": [50.869977, 10.802062], "bbox": [50.865678, 10.791635, 50.874225, 10.81093], "holes": 18}
+{"id": "w349328704", "name": "GolfRange München-Brunnthal (3-Loch Platz)", "center": [48.026369, 11.675883], "bbox": [48.025655, 11.674944, 48.027129, 11.67754], "holes": 3}
+{"id": "r21177270", "name": "Golf-Club Kitzeberg e.V.", "center": [54.359085, 10.192654], "bbox": [54.353031, 10.189964, 54.362088, 10.206365], "holes": 18}
+{"id": "w354932453", "name": "Blauer Platz", "center": [49.864459, 8.812849], "bbox": [49.863001, 8.81082, 49.866152, 8.814958], "holes": 9}
+{"id": "w359386281", "name": "Westfälischer Golf-Club Gütersloh", "center": [51.846848, 8.414728], "bbox": [51.842994, 8.403021, 51.850703, 8.424884], "holes": 18}
+{"id": "r5357878", "name": "Swingolf Schülp bei Nortorf", "center": [54.165334, 9.875037], "bbox": [54.164265, 9.870699, 54.166575, 9.879396], "holes": 18}
+{"id": "r5386187", "name": "Golf-Club Haus Oefte", "center": [51.364809, 6.965952], "bbox": [51.360176, 6.957552, 51.375606, 6.971928], "holes": 18}
+{"id": "w365593806", "name": "Golfplatz Kirchroth", "center": [48.941094, 12.556637], "bbox": [48.936676, 12.548554, 48.945216, 12.565147], "holes": 18}
+{"id": "w366211469", "name": "GolfCity Köln Pulheim", "center": [50.941505, 6.798996], "bbox": [50.9389, 6.791265, 50.944371, 6.806387], "holes": 24}
+{"id": "r11771837", "name": "Golfclub Wilhelmshaven-Friesland e.V.", "center": [53.547944, 8.037449], "bbox": [53.544031, 8.026799, 53.554689, 8.041906], "holes": 18}
+{"id": "w377460498", "name": "Golfplatz Lichtenau-Weikershof", "center": [49.266683, 10.671399], "bbox": [49.26082, 10.66086, 49.27259, 10.674914], "holes": 18}
+{"id": "w380663307", "name": "Golf- und Land-Club Köln e.V.", "center": [50.970819, 7.125554], "bbox": [50.966366, 7.118377, 50.975642, 7.134306], "holes": 18}
+{"id": "w382363791", "name": "Sport- & Golf-Resort Gut Wissmannshof - Course Gelb", "center": [51.387764, 9.59881], "bbox": [51.383248, 9.587934, 51.39232, 9.601968], "holes": 9}
+{"id": "w384287866", "name": "Bodensee Swingolf", "center": [47.741377, 9.384908], "bbox": [47.739841, 9.383328, 47.743013, 9.387625], "holes": 12}
+{"id": "w387447991", "name": "GolfCity München Puchheim", "center": [48.167496, 11.362095], "bbox": [48.164997, 11.356651, 48.169994, 11.366954], "holes": 9}
+{"id": "r7380979", "name": "Golfclub Stahlberg", "center": [51.696057, 8.00543], "bbox": [51.689686, 7.995115, 51.702396, 8.013147], "holes": 18}
+{"id": "w393419022", "name": "Winstongolf", "center": [53.651998, 11.591659], "bbox": [53.643448, 11.582893, 53.660807, 11.605732], "holes": 36}
+{"id": "r5975851", "name": "Golfen in Hiltrup", "center": [51.88828, 7.643714], "bbox": [51.881022, 7.637658, 51.889307, 7.647146], "holes": 9}
+{"id": "r6079712", "name": "Golfclub Münster-Wilkinghege", "center": [51.991682, 7.580273], "bbox": [51.987155, 7.576411, 51.997096, 7.590084], "holes": 18}
+{"id": "r6092747", "name": "Golf-Club Kürten e.V. Bergerhöhe", "center": [51.062728, 7.276842], "bbox": [51.056532, 7.272815, 51.069223, 7.294596], "holes": 26}
+{"id": "w412396045", "name": "Van der Valk Golf Club", "center": [53.654265, 12.341166], "bbox": [53.65097, 12.331985, 53.657446, 12.347229], "holes": 18}
+{"id": "r3579519", "name": "Golfclub Memmingen Gut Westerhart", "center": [47.96631, 10.126302], "bbox": [47.962652, 10.115586, 47.970287, 10.134008], "holes": 27}
+{"id": "w448541036", "name": "Kurzplatz", "center": [51.469487, 12.010834], "bbox": [51.468526, 12.00771, 51.470445, 12.01165], "holes": 6}
+{"id": "w453091025", "name": "Golfclub Gera", "center": [50.787311, 12.004531], "bbox": [50.781241, 11.994362, 50.793382, 12.00958], "holes": 18}
+{"id": "w457622369", "name": "Golfpark Schloss Wilkendorf", "center": [52.618169, 13.91271], "bbox": [52.608835, 13.900188, 52.628036, 13.9231], "holes": 36}
+{"id": "w461207668", "name": "Golfclub Wittgensteiner Land e. V.", "center": [50.990412, 8.401149], "bbox": [50.985157, 8.396095, 50.996165, 8.407602], "holes": 15}
+{"id": "r3349714", "name": "Golfclub Fränkische Schweiz", "center": [49.774594, 11.246723], "bbox": [49.771718, 11.241059, 49.785322, 11.256833], "holes": 18}
+{"id": "w504621926", "name": "Niedersachsen-Kurs", "center": [51.656156, 10.010735], "bbox": [51.650921, 9.996697, 51.661363, 10.018459], "holes": 18}
+{"id": "w504637871", "name": "Public Course", "center": [51.659373, 10.013159], "bbox": [51.657429, 10.011042, 51.66132, 10.018243], "holes": 6}
+{"id": "w524444292", "name": "COBRA PUMA GOLF Akademie", "center": [49.296016, 11.591559], "bbox": [49.293584, 11.587575, 49.298475, 11.5955], "holes": 9}
+{"id": "r7521568", "name": "Golfclub am Deister", "center": [52.194838, 9.481874], "bbox": [52.190661, 9.47438, 52.198941, 9.494539], "holes": 36}
+{"id": "r7690998", "name": "Golfclub Sinsheim Buchenauer Hof", "center": [49.206581, 8.824996], "bbox": [49.203925, 8.813036, 49.21275, 8.834175], "holes": 18}
+{"id": "r1762036", "name": "Golfclub Nahetal", "center": [49.794779, 7.812361], "bbox": [49.789985, 7.80391, 49.79946, 7.816431], "holes": 18}
+{"id": "r7819401", "name": "Golf Resort Bitburger Land", "center": [49.999413, 6.459084], "bbox": [49.994423, 6.454033, 50.004415, 6.475474], "holes": 1}
+{"id": "w577155830", "name": "Golf Club Domäne Niederreutin", "center": [48.529454, 8.801211], "bbox": [48.523967, 8.787648, 48.535125, 8.811488], "holes": 9}
+{"id": "r8314211", "name": "Red Golf Quickborn", "center": [53.723025, 9.929555], "bbox": [53.720802, 9.925762, 53.725538, 9.933099], "holes": 5}
+{"id": "r13452727", "name": "Golfclub Chemnitz", "center": [50.766932, 12.88502], "bbox": [50.763342, 12.880247, 50.770382, 12.902916], "holes": 18}
+{"id": "w607700373", "name": "Golfclub Markkleeberg am See e.V.", "center": [51.271133, 12.351288], "bbox": [51.268086, 12.348143, 51.274184, 12.355427], "holes": 9}
+{"id": "w616305198", "name": "Golfpark Karlsruhe Gut Batzenhof", "center": [48.957939, 8.494849], "bbox": [48.95106, 8.471145, 48.964498, 8.500443], "holes": 15}
+{"id": "r2170751", "name": "Golfplatz Steinbach Schönbach", "center": [49.997272, 10.653452], "bbox": [49.992293, 10.646329, 50.002272, 10.658883], "holes": 35}
+{"id": "w683494022", "name": "Golfclub Gut-Düneburg", "center": [52.780356, 7.206072], "bbox": [52.773852, 7.193441, 52.78684, 7.214464], "holes": 18}
+{"id": "r9722804", "name": "Münchner Golf Club e.V. Thalkirchen", "center": [48.090386, 11.541552], "bbox": [48.086376, 11.53973, 48.093504, 11.545829], "holes": 9}
+{"id": "r9852431", "name": "Golf-Club Sigmaringen Zollern-Alb", "center": [48.055091, 9.176523], "bbox": [48.051184, 9.171441, 48.058995, 9.18821], "holes": 7}
+{"id": "r16335010", "name": "Golfclub Schaumburg", "center": [52.273556, 9.140319], "bbox": [52.270352, 9.135021, 52.278813, 9.152411], "holes": 18}
+{"id": "w775013769", "name": "Course \"Mosel\"", "center": [50.122119, 7.170618], "bbox": [50.118133, 7.162374, 50.126105, 7.174357], "holes": 8}
+{"id": "r11161971", "name": "Golf am Katzberg", "center": [51.098839, 6.932925], "bbox": [51.095787, 6.928078, 51.10189, 6.937838], "holes": 9}
+{"id": "w814243542", "name": "18 hole course", "center": [48.866111, 12.663421], "bbox": [48.861086, 12.658497, 48.871121, 12.675587], "holes": 18}
+{"id": "w814247733", "name": "Driving Range & Public Course", "center": [48.869699, 12.657256], "bbox": [48.867937, 12.653941, 48.871445, 12.660514], "holes": 5}
+{"id": "r8443839", "name": "Golfclub Bremerhaven Bürgerpark", "center": [53.535772, 8.617452], "bbox": [53.532401, 8.609398, 53.54609, 8.620776], "holes": 18}
+{"id": "w835808963", "name": "5-Loch Akademieplatz Golf", "center": [48.296167, 11.208956], "bbox": [48.295057, 11.207266, 48.297331, 11.209966], "holes": 6}
+{"id": "w882559026", "name": "GC Egmating Arabella Course", "center": [48.003484, 11.801589], "bbox": [48.002214, 11.798736, 48.004667, 11.805374], "holes": 9}
+{"id": "w887918827", "name": "Golfplatz Reichshof Hassel", "center": [50.962483, 7.74057], "bbox": [50.959972, 7.737799, 50.96495, 7.746355], "holes": 1}
+{"id": "w888097384", "name": "Golfplatz Reichshof Hassel", "center": [50.966301, 7.738398], "bbox": [50.964638, 7.732573, 50.968024, 7.741062], "holes": 2}
+{"id": "w890002633", "name": "Golfpark Gerolsbach", "center": [48.474839, 11.382062], "bbox": [48.469745, 11.374476, 48.480388, 11.387962], "holes": 22}
+{"id": "r8785391", "name": "Golfclub Burg Overbach", "center": [50.910999, 7.413572], "bbox": [50.905541, 7.405095, 50.917301, 7.421865], "holes": 18}
+{"id": "w902854771", "name": "Golf Club Hubbelrath", "center": [51.259424, 6.925654], "bbox": [51.255183, 6.915694, 51.26365, 6.936558], "holes": 36}
+{"id": "r22068593", "name": "Golfplatz Tessin", "center": [54.037171, 12.472106], "bbox": [54.033023, 12.462765, 54.040221, 12.476852], "holes": 9}
+{"id": "w937891236", "name": "SuperSeven", "center": [47.934439, 12.558737], "bbox": [47.932058, 12.553781, 47.936793, 12.562713], "holes": 7}
+{"id": "r12808130", "name": "Golfzentrum München Riem", "center": [48.148618, 11.676696], "bbox": [48.14503, 11.674982, 48.155546, 11.679514], "holes": 14}
+{"id": "r1629754", "name": "Mittelholsteinischer Golf-Club Aukrug", "center": [54.058244, 9.787333], "bbox": [54.054754, 9.779431, 54.06208, 9.795885], "holes": 18}
+{"id": "r13185927", "name": "Golfclub Schmallenberg", "center": [51.171084, 8.340258], "bbox": [51.162808, 8.320435, 51.179469, 8.347029], "holes": 9}
+{"id": "r13261203", "name": "SwinGolf Südstrand", "center": [54.092416, 10.836549], "bbox": [54.090574, 10.8334, 54.093303, 10.839721], "holes": 18}
+{"id": "r1328432", "name": "Licher Golf-Club", "center": [50.511159, 8.793614], "bbox": [50.503614, 8.787339, 50.51718, 8.800401], "holes": 11}
+{"id": "w1006906751", "name": "Golf Club Immenbeck", "center": [53.446678, 9.733844], "bbox": [53.443808, 9.728399, 53.449599, 9.739205], "holes": 9}
+{"id": "w1011907008", "name": "Kurzplatz", "center": [52.259151, 7.876608], "bbox": [52.257844, 7.875263, 52.260259, 7.877688], "holes": 6}
+{"id": "r368524", "name": "Golfpark Gut Häusern", "center": [48.347742, 11.423721], "bbox": [48.342163, 11.406738, 48.353472, 11.430663], "holes": 18}
+{"id": "w1043834375", "name": "Golfclub Rheinblick", "center": [47.602504, 8.575487], "bbox": [47.598394, 8.56546, 47.607482, 8.587654], "holes": 18}
+{"id": "w1056171186", "name": "Forest Pines", "center": [51.782513, 8.773039], "bbox": [51.77671, 8.761144, 51.788318, 8.779045], "holes": 18}
+{"id": "r14097229", "name": "Golf- und Landclub Bad Salzuflen", "center": [52.103856, 8.750523], "bbox": [52.099844, 8.743775, 52.114182, 8.755004], "holes": 18}
+{"id": "r14151257", "name": "Golfclub Weserbergland", "center": [51.886253, 9.345953], "bbox": [51.877047, 9.334421, 51.8881, 9.35161], "holes": 18}
+{"id": "r14160512", "name": "Bad Driburger Golfclub", "center": [51.745956, 9.031555], "bbox": [51.737911, 9.026095, 51.750835, 9.037243], "holes": 18}
+{"id": "r14169820", "name": "Golf Club Marienfeld", "center": [51.953219, 8.253117], "bbox": [51.950653, 8.246973, 51.958911, 8.263215], "holes": 18}
+{"id": "r14192332", "name": "Golfclub Varus", "center": [52.410262, 8.162583], "bbox": [52.401493, 8.149378, 52.414727, 8.168678], "holes": 21}
+{"id": "r3336715", "name": "New Golf Club Neu-Ulm", "center": [48.414728, 10.026734], "bbox": [48.410285, 10.018221, 48.41699, 10.032197], "holes": 9}
+{"id": "r14244964", "name": "Golfclub Schultenhof", "center": [52.017827, 8.093616], "bbox": [52.010287, 8.08763, 52.021567, 8.106719], "holes": 18}
+{"id": "r14255229", "name": "Golf Club Teutoburger Wald", "center": [52.081591, 8.360918], "bbox": [52.077385, 8.344287, 52.090226, 8.368915], "holes": 32}
+{"id": "w1072008687", "name": "Old Course", "center": [51.78308, 8.782619], "bbox": [51.780837, 8.778624, 51.78532, 8.787954], "holes": 9}
+{"id": "r14324672", "name": "Golfclub Gerhelm, Nürnberger Land e.V.", "center": [49.619636, 11.461389], "bbox": [49.610915, 11.452225, 49.625839, 11.468207], "holes": 18}
+{"id": "w1124782532", "name": "Sunrise- und Brillen.de-Platz", "center": [52.330396, 13.456185], "bbox": [52.326893, 13.450363, 52.334618, 13.461749], "holes": 12}
+{"id": "r3815722", "name": "Golf Club Oldenburger Land", "center": [53.036798, 8.393066], "bbox": [53.031888, 8.386826, 53.041536, 8.40114], "holes": 18}
+{"id": "r15050438", "name": "Golfclub Hellengerst", "center": [47.658422, 10.192331], "bbox": [47.654694, 10.184753, 47.662183, 10.201292], "holes": 18}
+{"id": "r2233239", "name": "Golf Gut Glinde", "center": [53.529743, 10.206193], "bbox": [53.522803, 10.193943, 53.536624, 10.210733], "holes": 31}
+{"id": "w1136499895", "name": "Golf Leonhardshaun", "center": [48.665969, 12.22472], "bbox": [48.662403, 12.221584, 48.669382, 12.230624], "holes": 14}
+{"id": "r15543567", "name": "Par Aide", "center": [50.619529, 7.174538], "bbox": [50.616965, 7.171933, 50.622113, 7.178897], "holes": 4}
+{"id": "r15595218", "name": "Golf Club Kassel-Wilhelmshöhe e. V.", "center": [51.311344, 9.3722], "bbox": [51.309466, 9.36187, 51.316204, 9.387573], "holes": 18}
+{"id": "r2260820", "name": "Golfpark Gut Deinster Mühle", "center": [53.537754, 9.435327], "bbox": [53.531583, 9.42163, 53.544712, 9.442144], "holes": 18}
+{"id": "w1208001611", "name": "Golfanlage Holledau", "center": [48.574121, 11.812938], "bbox": [48.569153, 11.802837, 48.579028, 11.827637], "holes": 36}
+{"id": "r14099151", "name": "Golfclub Osnabrück-Dütetal e.V.", "center": [52.301753, 7.915399], "bbox": [52.298009, 7.909979, 52.30551, 7.935975], "holes": 18}
+{"id": "r15699198", "name": "Golfclub Münsterland e.V.", "center": [52.140771, 7.352441], "bbox": [52.139301, 7.342518, 52.145745, 7.354939], "holes": 9}
+{"id": "w1228750618", "name": "Golfclub Schloss Haag e.V.", "center": [51.53377, 6.32647], "bbox": [51.526868, 6.311981, 51.540433, 6.335928], "holes": 24}
+{"id": "w1229140525", "name": "Golfclub Issum-Niederrhein e.V.", "center": [51.532051, 6.454402], "bbox": [51.527314, 6.448591, 51.536787, 6.465117], "holes": 18}
+{"id": "w1232973689", "name": "Golfclub Emstal e.V.", "center": [52.53747, 7.272237], "bbox": [52.530839, 7.266661, 52.544068, 7.286396], "holes": 15}
+{"id": "w1241221530", "name": "Golf Club Schloß Klingenburg e.V.", "center": [48.354737, 10.416254], "bbox": [48.349547, 10.406983, 48.360509, 10.425884], "holes": 18}
+{"id": "r17099325", "name": "Golfclub Rochushof", "center": [47.816953, 9.427393], "bbox": [47.813277, 9.421066, 47.820488, 9.433029], "holes": 2}
+{"id": "w1251926950", "name": "Lenné Course", "center": [52.414395, 12.879335], "bbox": [52.409443, 12.874334, 52.418914, 12.884309], "holes": 8}
+{"id": "r3403977", "name": "Golfclub Schloss Maxlrain", "center": [47.899081, 11.995232], "bbox": [47.890577, 11.989222, 47.90758, 12.003649], "holes": 18}
+{"id": "r17739551", "name": "Golf Schloss Ranzow", "center": [54.581292, 13.627924], "bbox": [54.5762, 13.621182, 54.584048, 13.634906], "holes": 18}
+{"id": "r5472910", "name": "Golf Club Ulm e.V.", "center": [48.287267, 10.041643], "bbox": [48.282465, 10.036402, 48.292082, 10.053092], "holes": 18}
+{"id": "w1314960101", "name": "Canyon Course", "center": [51.383712, 9.582231], "bbox": [51.381534, 9.580091, 51.385918, 9.584447], "holes": 9}
+{"id": "w1314960111", "name": "Sport- & Golf-Resort Gut Wissmannshof - Course Landefeld (Blau)", "center": [51.387965, 9.595059], "bbox": [51.383902, 9.586269, 51.392154, 9.597598], "holes": 9}
+{"id": "r18050481", "name": "GolfResort Weimarer Land", "center": [50.877246, 11.341447], "bbox": [50.867322, 11.322703, 50.887175, 11.357389], "holes": 60}
+{"id": "r18176601", "name": "Golfclub am Meer", "center": [53.204445, 7.994998], "bbox": [53.201084, 7.982403, 53.207901, 8.003649], "holes": 18}
+{"id": "r19213794", "name": "Golf in Hude", "center": [53.105611, 8.424316], "bbox": [53.099994, 8.408023, 53.111092, 8.434736], "holes": 27}
+{"id": "r13499168", "name": "Golfclub-Varmert e.V.", "center": [51.121728, 7.555578], "bbox": [51.114969, 7.541673, 51.125511, 7.557937], "holes": 17}
+{"id": "r19284801", "name": "Golfanlage Felderbach", "center": [51.317276, 7.228065], "bbox": [51.311748, 7.215409, 51.32049, 7.233785], "holes": 18}
+{"id": "r6996744", "name": "Golfclub Reischenhof e.V.", "center": [48.168227, 10.019345], "bbox": [48.161773, 10.015351, 48.175271, 10.036602], "holes": 25}
+{"id": "r12615854", "name": "GolfRange Dortmund", "center": [51.515205, 7.528345], "bbox": [51.513373, 7.522113, 51.517165, 7.53411], "holes": 9}
+{"id": "r19734320", "name": "Golfclub Landshut e.V.", "center": [48.595308, 12.074391], "bbox": [48.587908, 12.059167, 48.602748, 12.081197], "holes": 18}
+{"id": "r2672161", "name": "Dortmunder Golfclub e.V.", "center": [51.434907, 7.48309], "bbox": [51.431034, 7.474321, 51.440088, 7.498085], "holes": 18}
+{"id": "r19955495", "name": "Golfplatz Bauernberg", "center": [47.830116, 12.334751], "bbox": [47.826469, 12.322094, 47.834323, 12.335723], "holes": 18}
+{"id": "w1476106617", "name": "Öffentlicher 9-Loch Platz", "center": [52.901322, 7.975617], "bbox": [52.899105, 7.97089, 52.903566, 7.979502], "holes": 9}
+{"id": "w1476226086", "name": "18-Loch Meisterschaftsplatz", "center": [52.900987, 7.966952], "bbox": [52.894406, 7.960002, 52.907529, 7.976658], "holes": 18}
+{"id": "r20300480", "name": "Golfclub Kaiserhöhe", "center": [49.395686, 9.479316], "bbox": [49.389555, 9.472385, 49.401904, 9.487478], "holes": 27}
+{"id": "r3199493", "name": "Golfplatz Poppenreut", "center": [48.741387, 13.665943], "bbox": [48.736241, 13.65464, 48.746566, 13.677016], "holes": 18}
+{"id": "r955144", "name": "Golfplatz Haghof", "center": [48.853347, 9.643094], "bbox": [48.848163, 9.628367, 48.858497, 9.649937], "holes": 25}
+{"id": "r1326323", "name": "Golfclub Hetzenhof", "center": [48.780215, 9.67817], "bbox": [48.777015, 9.670901, 48.783412, 9.710451], "holes": 33}
+{"id": "w1549034825", "name": "Kurzplatz Gleidingen", "center": [52.272638, 9.85534], "bbox": [52.270701, 9.853287, 52.273887, 9.858483], "holes": 6}
+{"id": "r21278222", "name": "Golfplatz Huckingen", "center": [51.357876, 6.757641], "bbox": [51.355534, 6.750488, 51.37118, 6.768777], "holes": 33}
+{"id": "w1564377532", "name": "Golfclub Urloffen", "center": [48.569003, 7.995929], "bbox": [48.565408, 7.988219, 48.572546, 8.005896], "holes": 43}
+{"id": "w1564377551", "name": "Golfclub Urloffen", "center": [48.571319, 8.006064], "bbox": [48.569632, 8.003075, 48.573056, 8.009239], "holes": 11}
+{"id": "r6195332", "name": "Golfclub am Donner Kleve", "center": [53.98191, 9.153456], "bbox": [53.9782, 9.134139, 53.987473, 9.159482], "holes": 18}
+{"id": "r21706394", "name": "Golfplatz Thailing", "center": [48.11065, 12.001681], "bbox": [48.107088, 11.992184, 48.114229, 12.014165], "holes": 18}
+{"id": "w1569238485", "name": "GolfRange München-Brunnthal (Platz Brunnthal)", "center": [48.024661, 11.676475], "bbox": [48.022359, 11.673, 48.026865, 11.680805], "holes": 9}
+{"id": "w1569238486", "name": "GolfRange München-Brunnthal (Platz Kirchstockach)", "center": [48.027218, 11.670104], "bbox": [48.025496, 11.668316, 48.028881, 11.673783], "holes": 9}
+{"id": "w1569494849", "name": "Golf-Club Ebersberg e.V. (18-Loch Platz)", "center": [48.112149, 12.026108], "bbox": [48.105632, 12.012396, 48.118617, 12.032536], "holes": 18}
+{"id": "w1569495699", "name": "Golf-Club Ebersberg (9-Loch Sepp-Maier-Platz)", "center": [48.110225, 12.030288], "bbox": [48.108594, 12.026291, 48.112004, 12.034956], "holes": 9}
+{"id": "r22076080", "name": "Golfclub \"Zum Fischland\" e.V.", "center": [54.226965, 12.395317], "bbox": [54.223955, 12.391421, 54.229337, 12.402892], "holes": 9}
+{"id": "h24630095", "name": null, "center": [48.953391, 8.736053], "bbox": [48.951625, 8.734367, 48.955077, 8.737704], "holes": 6}
+{"id": "h380357020", "name": null, "center": [47.628413, 7.982279], "bbox": [47.623289, 7.975545, 47.633081, 7.989104], "holes": 12}
+{"id": "h532948662", "name": null, "center": [51.523372, 9.916144], "bbox": [51.522145, 9.914903, 51.52453, 9.917359], "holes": 18}
+{"id": "h547460665", "name": null, "center": [49.99813, 6.464367], "bbox": [49.994075, 6.454517, 50.0022, 6.474053], "holes": 9}
+{"id": "h684939870", "name": null, "center": [50.978788, 9.339821], "bbox": [50.977579, 9.338527, 50.980058, 9.341112], "holes": 18}
+{"id": "h854292496", "name": null, "center": [48.555085, 12.179046], "bbox": [48.553962, 12.177883, 48.556206, 12.180205], "holes": 5}
+{"id": "h1036631933", "name": null, "center": [51.543693, 7.559541], "bbox": [51.539253, 7.550242, 51.548578, 7.567828], "holes": 18}
+{"id": "h981203555", "name": null, "center": [53.786943, 7.914509], "bbox": [53.784951, 7.912365, 53.78959, 7.916688], "holes": 3}
+{"id": "h1017403655", "name": null, "center": [51.704136, 9.995888], "bbox": [51.702984, 9.994554, 51.705271, 9.997221], "holes": 18}
+{"id": "h1052743135", "name": null, "center": [47.959503, 9.653545], "bbox": [47.95822, 9.652165, 47.960738, 9.65491], "holes": 18}
+{"id": "h1073642776", "name": null, "center": [49.988132, 8.290167], "bbox": [49.986835, 8.288779, 49.989412, 8.291546], "holes": 18}
+{"id": "h1108382882", "name": null, "center": [50.771129, 6.552583], "bbox": [50.769977, 6.551253, 50.772291, 6.553909], "holes": 12}
+{"id": "h1192197470", "name": null, "center": [48.470319, 10.929413], "bbox": [48.467963, 10.927032, 48.472379, 10.931452], "holes": 18}
+{"id": "h1240160369", "name": null, "center": [51.480496, 6.609677], "bbox": [51.478455, 6.60742, 51.482541, 6.611785], "holes": 9}
+{"id": "h1294685361", "name": null, "center": [49.560382, 8.250787], "bbox": [49.558275, 8.248232, 49.562597, 8.253339], "holes": 29}
+{"id": "h1300055957", "name": null, "center": [54.303515, 10.775863], "bbox": [54.301754, 10.772859, 54.305236, 10.778978], "holes": 18}
+{"id": "h1314960049", "name": null, "center": [51.382062, 9.58523], "bbox": [51.380828, 9.583879, 51.383219, 9.586581], "holes": 18}
+{"id": "h1318803066", "name": null, "center": [48.110374, 11.780361], "bbox": [48.109126, 11.779005, 48.111602, 11.781717], "holes": 18}
+{"id": "h1365568050", "name": null, "center": [50.090251, 9.089588], "bbox": [50.089104, 9.088202, 50.09143, 9.090973], "holes": 18}
+{"id": "h1389351512", "name": null, "center": [48.716276, 13.625845], "bbox": [48.712968, 13.620547, 48.719632, 13.631329], "holes": 9}
+{"id": "h1424382802", "name": null, "center": [49.303072, 8.705806], "bbox": [49.302004, 8.704732, 49.304182, 8.706881], "holes": 4}
+{"id": "h1443878840", "name": null, "center": [49.381121, 8.588534], "bbox": [49.379888, 8.587257, 49.382354, 8.58981], "holes": 18}
+{"id": "h1452675809", "name": null, "center": [52.006372, 8.458534], "bbox": [52.005207, 8.457116, 52.007596, 8.459954], "holes": 18}
+{"id": "h1479302862", "name": null, "center": [48.169071, 10.026328], "bbox": [48.163974, 10.021118, 48.174122, 10.03288], "holes": 3}
+{"id": "h1590527706", "name": null, "center": [48.05425, 9.179344], "bbox": [48.050773, 9.172241, 48.059352, 9.188341], "holes": 11}
