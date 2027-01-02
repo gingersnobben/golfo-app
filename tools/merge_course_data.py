@@ -22,6 +22,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_course_data import build_tiles  # noqa: E402
+from join_split_courses import join  # noqa: E402
 
 
 def read_manifest(path):
@@ -60,7 +61,7 @@ def merge(new, old, names, out):
     os.makedirs(os.path.join(out, "courses"))
     old_regions = set(read_json(os.path.join(old, "meta.json"), {}).get("regions", []))
 
-    taken, all_entries, included = set(), [], []
+    taken, all_entries, included, manifests = set(), [], [], {}
 
     def add(entries, source):
         """Kopierar banorna. Samma bana i två regioner (vid en gräns) tas bara en gång."""
@@ -79,7 +80,7 @@ def merge(new, old, names, out):
         entries = read_manifest(os.path.join(new, name, "manifest.jsonl"))
         if entries:
             add(entries, os.path.join(new, name))
-            write_manifest(os.path.join(out, "manifests", f"{name}.jsonl"), entries)
+            manifests[name] = entries
             included.append(name)
             print(f"{name}: {len(entries)} courses, new", flush=True)
         else:
@@ -90,7 +91,7 @@ def merge(new, old, names, out):
         entries = read_manifest(os.path.join(old, "manifests", f"{name}.jsonl"))
         if entries:
             add(entries, old)
-            write_manifest(os.path.join(out, "manifests", f"{name}.jsonl"), entries)
+            manifests[name] = entries
             included.append(name)
             print(f"{name}: {len(entries)} courses, kept from last build", flush=True)
         elif name in old_regions:
@@ -108,6 +109,15 @@ def merge(new, old, names, out):
     before = read_json(os.path.join(old, "meta.json"), {}).get("courses", 0)
     if len(all_entries) < before * 0.9:
         sys.exit(f"Only {len(all_entries)} courses, was {before} – nothing is published")
+
+    # Banor som är ritade i två delar blir hela. Listorna per region skrivs efteråt, så att de stämmer.
+    removed = join(out, all_entries)
+    print(f"{len(removed)} split courses joined", flush=True)
+    current = {entry["id"]: entry for entry in all_entries if entry["id"] not in removed}
+    all_entries = list(current.values())
+    for name, entries in manifests.items():
+        write_manifest(os.path.join(out, "manifests", f"{name}.jsonl"),
+                       [current[e["id"]] for e in entries if e["id"] in current])
 
     manifest = os.path.join(out, "all.jsonl")
     write_manifest(manifest, all_entries)
